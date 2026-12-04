@@ -13,7 +13,7 @@
       sound:
         path: /Audio/Ambience/Objects/periodic_beep.ogg
     - type: Sprite
-      sprite: _Funkystation/Structures/Power/smes.rsi # Funky
+      sprite: _Maristation/Structures/Power/smes.rsi # Mari
       snapCardinals: true
       layers:
         - state: smes
@@ -54,7 +54,7 @@
       sourceNode: input
       loadNode: output
       collectionName: smes
-      sprite: _Funkystation/Structures/Power/smes.rsi # Funky
+      sprite: _Maristation/Structures/Power/smes.rsi # Mari
       state: static
     - type: BatteryDischarger
       voltage: High
@@ -153,7 +153,7 @@
   description: An even-higher-capacity superconducting magnetic energy storage (SMES) unit.
   components:
   - type: Sprite
-    sprite: _Funkystation/Structures/Power/smes.rsi # Funky
+    sprite: _Maristation/Structures/Power/smes.rsi # Mari
     snapCardinals: true
     layers:
     - state: advancedsmes
@@ -179,7 +179,7 @@
     sourceNode: input
     loadNode: output
     collectionName: smes
-    sprite: _Funkystation/Structures/Power/smes.rsi # Funky
+    sprite: _Maristation/Structures/Power/smes.rsi # Mari
     state: advancedsmes-static
 
 - type: entity
