@@ -19,7 +19,7 @@
   - type: Rotatable
     increment: 90
   - type: Sprite
-    sprite: _Funkystation/Structures/Piping/Atmospherics/pipe.rsi # Funky
+    sprite: _Maristation/Structures/Piping/Atmospherics/pipe.rsi # Mari
     drawdepth: ThinPipe
     visible: false
   - type: Appearance
@@ -76,9 +76,9 @@
   - type: AtmosPipeLayers
     spriteLayersRsiPaths:
       enum.PipeVisualLayers.Pipe:
-        Primary: _Funkystation/Structures/Piping/Atmospherics/pipe.rsi # Funky
-        Secondary: _Funkystation/Structures/Piping/Atmospherics/pipe_alt1.rsi # Funky
-        Tertiary: _Funkystation/Structures/Piping/Atmospherics/pipe_alt2.rsi # Funky
+        Primary: _Maristation/Structures/Piping/Atmospherics/pipe.rsi # Mari
+        Secondary: _Maristation/Structures/Piping/Atmospherics/pipe_alt1.rsi # Mari
+        Tertiary: _Maristation/Structures/Piping/Atmospherics/pipe_alt2.rsi # Mari
 
 - type: entity
   abstract: true
@@ -120,7 +120,7 @@
   - type: Item
     size: Small
     storedSprite:
-      sprite: _Funkystation/Structures/Piping/Atmospherics/pipe.rsi # Funky
+      sprite: _Maristation/Structures/Piping/Atmospherics/pipe.rsi # Mari
       state: storageHalf
   - type: GuideHelp
     guides:
@@ -158,7 +158,7 @@
     node: straight
   - type: Item
     storedSprite:
-      sprite: _Funkystation/Structures/Piping/Atmospherics/pipe.rsi # Funky
+      sprite: _Maristation/Structures/Piping/Atmospherics/pipe.rsi # Mari
       state: storageStraight
     shape:
     - 0,0,0,2
@@ -209,7 +209,7 @@
     - 1,1,1,1
     heldPrefix: Bend
     storedSprite:
-      sprite: _Funkystation/Structures/Piping/Atmospherics/pipe.rsi # Funky
+      sprite: _Maristation/Structures/Piping/Atmospherics/pipe.rsi # Mari
       state: storageBend
   - type: MeleeWeapon
     wideAnimationRotation: 180
@@ -247,7 +247,7 @@
   - type: Sprite
     layers:
     - sprite: !type:CreateVariants
-        values: [ _Funkystation/Structures/Piping/Atmospherics/pipe.rsi, _Funkystation/Structures/Piping/Atmospherics/pipe_alt1.rsi, _Funkystation/Structures/Piping/Atmospherics/pipe_alt2.rsi ] #Funky
+        values: [ _Maristation/Structures/Piping/Atmospherics/pipe.rsi, _Maristation/Structures/Piping/Atmospherics/pipe_alt1.rsi, _Maristation/Structures/Piping/Atmospherics/pipe_alt2.rsi ] #Mari
       state: pipeTJunction
       map: [ "enum.PipeVisualLayers.Pipe" ]
   - type: AtmosPipeLayers
@@ -260,7 +260,7 @@
   - type: Item
     heldPrefix: TJunction
     storedSprite:
-      sprite: _Funkystation/Structures/Piping/Atmospherics/pipe.rsi # Funky
+      sprite: _Maristation/Structures/Piping/Atmospherics/pipe.rsi # Mari
       state: storageTJunction
   - type: MeleeWeapon
     wideAnimationRotation: 90
@@ -296,7 +296,7 @@
   - type: Sprite
     layers:
     - sprite: !type:CreateVariants
-        values: [ _Funkystation/Structures/Piping/Atmospherics/pipe.rsi, _Funkystation/Structures/Piping/Atmospherics/pipe_alt1.rsi, _Funkystation/Structures/Piping/Atmospherics/pipe_alt2.rsi ] #Funky
+        values: [ _Maristation/Structures/Piping/Atmospherics/pipe.rsi, _Maristation/Structures/Piping/Atmospherics/pipe_alt1.rsi, _Maristation/Structures/Piping/Atmospherics/pipe_alt2.rsi ] #Mari
       state: pipeFourway
       map: [ "enum.PipeVisualLayers.Pipe" ]
   - type: AtmosPipeLayers
@@ -309,7 +309,7 @@
   - type: Item
     heldPrefix: Fourway
     storedSprite:
-      sprite: _Funkystation/Structures/Piping/Atmospherics/pipe.rsi # Funky
+      sprite: _Maristation/Structures/Piping/Atmospherics/pipe.rsi # Mari
       state: storageFourway
   - type: MeleeWeapon
     wideAnimationRotation: 90
@@ -356,14 +356,14 @@
   components:
   - type: Sprite
     layers:
-    - sprite: _Funkystation/Structures/Piping/Atmospherics/manifold.rsi #Funky
+    - sprite: _Maristation/Structures/Piping/Atmospherics/manifold.rsi #Mari
       state: pipeManifold
       map: [ "enum.PipeVisualLayers.Pipe" ]
   - type: PipeAppearance
     sprite:
-    - { sprite: _Funkystation/Structures/Piping/Atmospherics/manifold.rsi, state: pipeConnector } #Funky
-    - { sprite: _Funkystation/Structures/Piping/Atmospherics/manifold.rsi, state: pipeConnector_alt1 } #Funky
-    - { sprite: _Funkystation/Structures/Piping/Atmospherics/manifold.rsi, state: pipeConnector_alt2 } #Funky
+    - { sprite: _Maristation/Structures/Piping/Atmospherics/manifold.rsi, state: pipeConnector } #Mari
+    - { sprite: _Maristation/Structures/Piping/Atmospherics/manifold.rsi, state: pipeConnector_alt1 } #Mari
+    - { sprite: _Maristation/Structures/Piping/Atmospherics/manifold.rsi, state: pipeConnector_alt2 } #Mari
   - type: AtmosPipeLayers
     pipeLayersLocked: true
   - type: Construction
@@ -374,7 +374,7 @@
     shape:
     - 0,0,1,0
     storedSprite:
-      sprite: _Funkystation/Structures/Piping/Atmospherics/manifold.rsi # Funky
+      sprite: _Maristation/Structures/Piping/Atmospherics/manifold.rsi # Mari
       state: storageManifold
   - type: NodeContainer
     nodes:

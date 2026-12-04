@@ -12,13 +12,13 @@
   - type: Sprite
     sprite: !type:CreateVariants
        values:
-       - _Funkystation/Structures/Piping/Atmospherics/gas_pipe_sensor.rsi # Funky
-       - _Funkystation/Structures/Piping/Atmospherics/gas_pipe_sensor_alt1.rsi # Funky
-       - _Funkystation/Structures/Piping/Atmospherics/gas_pipe_sensor_alt2.rsi # Funky
+       - _Maristation/Structures/Piping/Atmospherics/gas_pipe_sensor.rsi # Mari
+       - _Maristation/Structures/Piping/Atmospherics/gas_pipe_sensor_alt1.rsi # Mari
+       - _Maristation/Structures/Piping/Atmospherics/gas_pipe_sensor_alt2.rsi # Mari
     drawdepth: BelowFloor
     layers:
     - sprite: !type:CreateVariants
-        values: [ _Funkystation/Structures/Piping/Atmospherics/pipe.rsi, _Funkystation/Structures/Piping/Atmospherics/pipe_alt1.rsi, _Funkystation/Structures/Piping/Atmospherics/pipe_alt2.rsi ] #Funky
+        values: [ _Maristation/Structures/Piping/Atmospherics/pipe.rsi, _Maristation/Structures/Piping/Atmospherics/pipe_alt1.rsi, _Maristation/Structures/Piping/Atmospherics/pipe_alt2.rsi ] #Mari
       map: [ "enum.PipeVisualLayers.Pipe" ]
       state: pipeStraight
     - map: ["base"]
@@ -30,9 +30,9 @@
     pipeLayer: !type:CreateVariants
       values: [ 0, 1, 2 ]
     spriteRsiPaths:
-      Primary: _Funkystation/Structures/Piping/Atmospherics/gas_pipe_sensor.rsi #Funky
-      Secondary: _Funkystation/Structures/Piping/Atmospherics/gas_pipe_sensor_alt1.rsi #Funky
-      Tertiary: _Funkystation/Structures/Piping/Atmospherics/gas_pipe_sensor_alt2.rsi #Funky
+      Primary: _Maristation/Structures/Piping/Atmospherics/gas_pipe_sensor.rsi #Mari
+      Secondary: _Maristation/Structures/Piping/Atmospherics/gas_pipe_sensor_alt1.rsi #Mari
+      Tertiary: _Maristation/Structures/Piping/Atmospherics/gas_pipe_sensor_alt2.rsi #Mari
   - type: Appearance
   - type: GenericVisualizer
     visuals:
