@@ -7,7 +7,7 @@
   components:
   - type: Sprite
     offset: -0.25, 1
-    sprite: Structures/Wallmounts/Lighting/light-small.rsi
+    sprite: _Maristation/Structures/Wallmounts/Lighting/light-small.rsi # Mari
     state: base
   - type: PointLight
     color: "#FFD1A3"
@@ -27,7 +27,7 @@
   description: "A light fixture. Draws power and produces light when equipped with a light bulb."
   components:
   - type: Sprite
-    sprite: Structures/Wallmounts/Lighting/light-small.rsi
+    sprite: _Maristation/Structures/Wallmounts/Lighting/light-small.rsi # Mari
     state: empty
   - type: AmbientSound
     enabled: false
@@ -143,7 +143,7 @@
   components:
   - type: Sprite
     offset: 0.25, 1
-    sprite: Structures/Wallmounts/Lighting/light-small.rsi
+    sprite: _Maristation/Structures/Wallmounts/Lighting/light-small.rsi # Mari
     state: base
   - type: PointLight
     color: "#FFD1A3"
@@ -163,7 +163,7 @@
   description: "A light fixture. Draws power and produces light when equipped with a light bulb."
   components:
   - type: Sprite
-    sprite: Structures/Wallmounts/Lighting/light-small.rsi
+    sprite: _Maristation/Structures/Wallmounts/Lighting/light-small.rsi # Mari
     state: empty
   - type: AmbientSound
     enabled: false
@@ -278,8 +278,8 @@
   suffix: Left
   components:
   - type: Sprite
-    sprite: Structures/Wallmounts/Lighting/emergency-light.rsi
-    offset: -0.25, 1.25
+    sprite: _Maristation/Structures/Wallmounts/Lighting/emergency-light.rsi # Mari
+    offset: -0.25, 1 # Mari
     layers:
     - state: base
       map: [ "enum.EmergencyLightVisualLayers.Base" ]
@@ -301,8 +301,8 @@
   suffix: Right
   components:
   - type: Sprite
-    sprite: Structures/Wallmounts/Lighting/emergency-light.rsi
-    offset: 0.25, 1.25
+    sprite: _Maristation/Structures/Wallmounts/Lighting/emergency-light.rsi # Mari
+    offset: 0.25, 1 # Mari
     layers:
     - state: base
       map: [ "enum.EmergencyLightVisualLayers.Base" ]
