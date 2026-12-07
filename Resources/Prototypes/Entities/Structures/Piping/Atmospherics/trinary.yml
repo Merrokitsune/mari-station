@@ -42,10 +42,10 @@
       visibleLayers:
       - enum.SubfloorLayers.FirstLayer
     - type: Sprite
-      sprite: _Funkystation/Structures/Piping/Atmospherics/gasfilter.rsi # Funky
+      sprite: _Maristation/Structures/Piping/Atmospherics/gasfilter.rsi # Mari
       layers:
         - sprite: !type:CreateVariants
-            values: [  _Funkystation/Structures/Piping/Atmospherics/pipe.rsi,  _Funkystation/Structures/Piping/Atmospherics/pipe_alt1.rsi,  _Funkystation/Structures/Piping/Atmospherics/pipe_alt2.rsi ] #Funky
+            values: [  _Maristation/Structures/Piping/Atmospherics/pipe.rsi,  _Maristation/Structures/Piping/Atmospherics/pipe_alt1.rsi,  _Maristation/Structures/Piping/Atmospherics/pipe_alt2.rsi ] #Mari
           state: pipeTrinaryConnectors
           map: [ "enum.PipeVisualLayers.Pipe" ]
         - state: gasFilter
@@ -105,10 +105,10 @@
     visibleLayers:
     - enum.SubfloorLayers.FirstLayer
   - type: Sprite
-    sprite: _Funkystation/Structures/Piping/Atmospherics/gasfilter.rsi # Funky
+    sprite: _Maristation/Structures/Piping/Atmospherics/gasfilter.rsi # Mari
     layers:
     - sprite: !type:CreateVariants
-        values: [  _Funkystation/Structures/Piping/Atmospherics/pipe.rsi,  _Funkystation/Structures/Piping/Atmospherics/pipe_alt1.rsi,  _Funkystation/Structures/Piping/Atmospherics/pipe_alt2.rsi ] #Funky
+        values: [  _Maristation/Structures/Piping/Atmospherics/pipe.rsi,  _Maristation/Structures/Piping/Atmospherics/pipe_alt1.rsi,  _Maristation/Structures/Piping/Atmospherics/pipe_alt2.rsi ] #Mari
       state: pipeTrinaryConnectors
       map: [ "enum.PipeVisualLayers.Pipe" ]
     - state: gasFilterF
@@ -158,10 +158,10 @@
       visibleLayers:
       - enum.SubfloorLayers.FirstLayer
     - type: Sprite
-      sprite: _Funkystation/Structures/Piping/Atmospherics/gasmixer.rsi # Funky
+      sprite: _Maristation/Structures/Piping/Atmospherics/gasmixer.rsi # Mari
       layers:
         - sprite: !type:CreateVariants
-            values: [  _Funkystation/Structures/Piping/Atmospherics/pipe.rsi,  _Funkystation/Structures/Piping/Atmospherics/pipe_alt1.rsi,  _Funkystation/Structures/Piping/Atmospherics/pipe_alt2.rsi ] #Funky
+            values: [  _Maristation/Structures/Piping/Atmospherics/pipe.rsi,  _Maristation/Structures/Piping/Atmospherics/pipe_alt1.rsi,  _Maristation/Structures/Piping/Atmospherics/pipe_alt2.rsi ] #Mari
           state: pipeTrinaryConnectors
           map: [ "enum.PipeVisualLayers.Pipe" ]
         - state: gasMixer
@@ -218,10 +218,10 @@
     mode: AlignAtmosPipeLayers
   components:
   - type: Sprite
-    sprite: _Funkystation/Structures/Piping/Atmospherics/gasmixer.rsi # Funky
+    sprite: _Maristation/Structures/Piping/Atmospherics/gasmixer.rsi # Mari
     layers:
     - sprite: !type:CreateVariants
-        values: [  _Funkystation/Structures/Piping/Atmospherics/pipe.rsi,  _Funkystation/Structures/Piping/Atmospherics/pipe_alt1.rsi,  _Funkystation/Structures/Piping/Atmospherics/pipe_alt2.rsi ] #Funky
+        values: [  _Maristation/Structures/Piping/Atmospherics/pipe.rsi,  _Maristation/Structures/Piping/Atmospherics/pipe_alt1.rsi,  _Maristation/Structures/Piping/Atmospherics/pipe_alt2.rsi ] #Mari
       state: pipeTrinaryConnectors
       map: [ "enum.PipeVisualLayers.Pipe" ]
     - state: gasMixerF
@@ -291,10 +291,10 @@
           nodeGroupID: Pipe
           pipeDirection: South
     - type: Sprite
-      sprite: _Funkystation/Structures/Piping/Atmospherics/pneumaticvalve.rsi # Funky
+      sprite: _Maristation/Structures/Piping/Atmospherics/pneumaticvalve.rsi # Mari
       layers:
         - sprite: !type:CreateVariants
-            values: [  _Funkystation/Structures/Piping/Atmospherics/pipe.rsi,  _Funkystation/Structures/Piping/Atmospherics/pipe_alt1.rsi,  _Funkystation/Structures/Piping/Atmospherics/pipe_alt2.rsi ] #Funky
+            values: [  _Maristation/Structures/Piping/Atmospherics/pipe.rsi,  _Maristation/Structures/Piping/Atmospherics/pipe_alt1.rsi,  _Maristation/Structures/Piping/Atmospherics/pipe_alt2.rsi ] #Mari
           state: pipeTrinaryConnectors
           map: [ "enum.PipeVisualLayers.Pipe" ]
         - state: off

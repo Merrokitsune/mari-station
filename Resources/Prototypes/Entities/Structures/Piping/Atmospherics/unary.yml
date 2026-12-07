@@ -54,10 +54,10 @@
       - enum.SubfloorLayers.FirstLayer
     - type: Sprite
       drawdepth: FloorObjects
-      sprite: _Funkystation/Structures/Piping/Atmospherics/vent.rsi # Funky
+      sprite: _Maristation/Structures/Piping/Atmospherics/vent.rsi # Mari
       layers:
         - sprite: !type:CreateVariants
-            values: [ _Funkystation/Structures/Piping/Atmospherics/pipe.rsi,  _Funkystation/Structures/Piping/Atmospherics/pipe_alt1.rsi,  _Funkystation/Structures/Piping/Atmospherics/pipe_alt2.rsi ] #Funky
+            values: [ _Maristation/Structures/Piping/Atmospherics/pipe.rsi,  _Maristation/Structures/Piping/Atmospherics/pipe_alt1.rsi,  _Maristation/Structures/Piping/Atmospherics/pipe_alt2.rsi ] #Mari
           state: pipeUnaryConnectors
           map: [ "enum.PipeVisualLayers.Pipe" ]
         - state: vent_off
@@ -112,10 +112,10 @@
       - enum.SubfloorLayers.FirstLayer
     - type: Sprite
       drawdepth: FloorObjects
-      sprite: _Funkystation/Structures/Piping/Atmospherics/vent.rsi # Funky
+      sprite: _Maristation/Structures/Piping/Atmospherics/vent.rsi # Mari
       layers:
         - sprite: !type:CreateVariants
-            values: [  _Funkystation/Structures/Piping/Atmospherics/pipe.rsi,  _Funkystation/Structures/Piping/Atmospherics/pipe_alt1.rsi,  _Funkystation/Structures/Piping/Atmospherics/pipe_alt2.rsi ] #Funky
+            values: [  _Maristation/Structures/Piping/Atmospherics/pipe.rsi,  _Maristation/Structures/Piping/Atmospherics/pipe_alt1.rsi,  _Maristation/Structures/Piping/Atmospherics/pipe_alt2.rsi ] #Mari
           state: pipeUnaryConnectors
           map: [ "enum.PipeVisualLayers.Pipe" ]
         - state: vent_passive
@@ -160,10 +160,10 @@
       - enum.SubfloorLayers.FirstLayer
     - type: Sprite
       drawdepth: FloorObjects
-      sprite: _Funkystation/Structures/Piping/Atmospherics/scrubber.rsi # Funky
+      sprite: _Maristation/Structures/Piping/Atmospherics/scrubber.rsi # Mari
       layers:
         - sprite: !type:CreateVariants
-            values: [  _Funkystation/Structures/Piping/Atmospherics/pipe.rsi,  _Funkystation/Structures/Piping/Atmospherics/pipe_alt1.rsi,  _Funkystation/Structures/Piping/Atmospherics/pipe_alt2.rsi ] #Funky
+            values: [  _Maristation/Structures/Piping/Atmospherics/pipe.rsi,  _Maristation/Structures/Piping/Atmospherics/pipe_alt1.rsi,  _Maristation/Structures/Piping/Atmospherics/pipe_alt2.rsi ] #Mari
           state: pipeUnaryConnectors
           map: [ "enum.PipeVisualLayers.Pipe" ]
         - state: scrub_off
@@ -215,11 +215,11 @@
   components:
     - type: Sprite
       drawdepth: FloorObjects
-      sprite: _Funkystation/Structures/Piping/Atmospherics/outletinjector.rsi # Funky
+      sprite: _Maristation/Structures/Piping/Atmospherics/outletinjector.rsi # Mari
       layers:
         - state: pipeUnaryConnectors
           sprite: !type:CreateVariants
-            values: [  _Funkystation/Structures/Piping/Atmospherics/pipe.rsi,  _Funkystation/Structures/Piping/Atmospherics/pipe_alt1.rsi,  _Funkystation/Structures/Piping/Atmospherics/pipe_alt2.rsi ] #Funky
+            values: [  _Maristation/Structures/Piping/Atmospherics/pipe.rsi,  _Maristation/Structures/Piping/Atmospherics/pipe_alt1.rsi,  _Maristation/Structures/Piping/Atmospherics/pipe_alt2.rsi ] #Mari
           map: [ "enum.PipeVisualLayers.Pipe" ]
         - state: injector
           map: [ "enum.SubfloorLayers.FirstLayer" ]
@@ -263,7 +263,7 @@
     mode: SnapgridCenter
   components:
     - type: Sprite
-      sprite: _Funkystation/Structures/Piping/Atmospherics/thermomachine.rsi # Funky
+      sprite: _Maristation/Structures/Piping/Atmospherics/thermomachine.rsi # Mari
       snapCardinals: true
     - type: Appearance
     - type: PipeColorVisuals

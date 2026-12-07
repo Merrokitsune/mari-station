@@ -13,7 +13,7 @@
       sound:
         path: /Audio/Ambience/Objects/periodic_beep.ogg
     - type: Sprite
-      sprite: _Funkystation/Structures/Power/smes.rsi # Funky
+      sprite: _Maristation/Structures/Power/smes.rsi # Mari
       snapCardinals: true
       layers:
         - state: smes
@@ -54,7 +54,7 @@
       sourceNode: input
       loadNode: output
       collectionName: smes
-      sprite: _Funkystation/Structures/Power/smes.rsi # Funky
+      sprite: _Maristation/Structures/Power/smes.rsi # Mari
       state: static
     - type: BatteryDischarger
       voltage: High
@@ -131,11 +131,11 @@
 - type: entity
   parent: BaseSMES
   id: SMESBasic
-  suffix: Basic, 8MJ
+  suffix: Basic, 120MJ # Maristation - SMES rework.
   components:
   - type: Battery
-    maxCharge: 8000000
-    startingCharge: 8000000
+    maxCharge: 120000000 # Maristation - SMES rework.
+    startingCharge: 120000000 # Maristation - SMES rework.
 
 - type: entity
   parent: SMESBasic
@@ -148,12 +148,12 @@
 - type: entity
   parent: BaseSMES
   id: SMESAdvanced
-  suffix: Advanced, 16MJ
+  suffix: Advanced, 240MJ
   name: advanced SMES
   description: An even-higher-capacity superconducting magnetic energy storage (SMES) unit.
   components:
   - type: Sprite
-    sprite: _Funkystation/Structures/Power/smes.rsi # Funky
+    sprite: _Maristation/Structures/Power/smes.rsi # Mari
     snapCardinals: true
     layers:
     - state: advancedsmes
@@ -172,14 +172,14 @@
   - type: Machine
     board: SMESAdvancedMachineCircuitboard
   - type: Battery
-    maxCharge: 16000000
-    startingCharge: 16000000
+    maxCharge: 240000000 # Maristation - SMES rework.
+    startingCharge: 240000000 # Maristation - SMES rework.
   - type: PowerMonitoringDevice
     group: SMES
     sourceNode: input
     loadNode: output
     collectionName: smes
-    sprite: _Funkystation/Structures/Power/smes.rsi # Funky
+    sprite: _Maristation/Structures/Power/smes.rsi # Mari
     state: advancedsmes-static
 
 - type: entity
