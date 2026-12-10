@@ -8,29 +8,10 @@
   },
   "states": [
     {
-      "name": "assembly"
-    },
-    {
       "name": "bolted_unlit"
     },
     {
-      "name": "closed"
-    },
-    {
       "name": "closed_unlit"
-    },
-    {
-      "name": "closing",
-      "delays": [
-        [
-          0.2,
-          0.2,
-          0.1,
-          0.1,
-          0.1,
-          0.3
-        ]
-      ]
     },
     {
       "name": "closing_unlit",
@@ -47,22 +28,6 @@
           0.1,
           0.1,
           0.1
-        ]
-      ]
-    },
-    {
-      "name": "open"
-    },
-    {
-      "name": "opening",
-      "delays": [
-        [
-          0.2,
-          0.2,
-          0.1,
-          0.1,
-          0.1,
-          0.3
         ]
       ]
     },
