@@ -32,12 +32,18 @@
       ]
     },
     {
+      "name": "open_unlit"
+    },
+    {
       "name": "opening_unlit",
       "delays": [
         [
           0.2
         ]
       ]
+    },
+    {
+      "name": "panel_closed"
     },
     {
       "name": "panel_closing",
