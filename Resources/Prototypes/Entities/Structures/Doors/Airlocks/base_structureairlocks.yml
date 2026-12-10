@@ -21,7 +21,7 @@
           "/Audio/Weapons/smash.ogg"
   - type: InteractionOutline
   - type: Sprite
-    noRot: true # Maristation - Would look odd if noRot is false.
+    snapCardinals: true # Maristation - Would look odd if snapCardinals is false.
     sprite: _Maristation/Structures/Doors/Airlocks/Standard/airlock-base.rsi # Mari
     layers:
     - state: closed
