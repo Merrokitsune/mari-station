@@ -7,12 +7,12 @@
   - type: AccessReader
     containerAccessProvider: board
   - type: Sprite
-    sprite: Structures/Doors/Airlocks/Standard/airlock-blastdoor.rsi
+    sprite: _Maristation/Structures/Doors/Airlocks/Standard/airlock-blastdoor.rsi # Mari
     layers:
     - state: closed
       map: ["enum.DoorVisualLayers.Base"]
     - state: welded
-      sprite: Structures/Doors/Airlocks/Effects/airlock-effects.rsi
+      sprite: _Maristation/Structures/Doors/Airlocks/Effects/airlock-effects.rsi # Mari
       map: ["enum.WeldableLayers.BaseWelded"]
   - type: Door
     closeTimeOne: 0.4
@@ -88,7 +88,7 @@
   description: Blast-retardant AND fire-retardant!
   components:
   - type: Sprite
-    sprite: Structures/Doors/Airlocks/Standard/airlock-blastdoor.rsi
+    sprite: _Maristation/Structures/Doors/Airlocks/Standard/airlock-blastdoor.rsi # Mari
     state: assembly
   - type: InteractionOutline
   - type: Damageable
@@ -181,12 +181,12 @@
   description: Don't lose a head!
   components:
   - type: Sprite
-    sprite: Structures/Doors/Airlocks/Standard/airlock-blastdoor.rsi
+    sprite: _Maristation/Structures/Doors/Airlocks/Standard/airlock-blastdoor.rsi # Mari
     layers:
     - state: closed
       map: ["enum.DoorVisualLayers.Base"]
     - state: welded
-      sprite: Structures/Doors/Airlocks/Effects/airlock-effects.rsi
+      sprite: _Maristation/Structures/Doors/Airlocks/Effects/airlock-effects.rsi # Mari
       map: ["enum.WeldableLayers.BaseWelded"]
       visible: true
   - type: Door

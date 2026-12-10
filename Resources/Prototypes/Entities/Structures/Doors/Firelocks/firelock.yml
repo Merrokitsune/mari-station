@@ -37,35 +37,36 @@
         sound:
           collection: MetalSlam
   - type: Sprite
-    sprite: Structures/Doors/Airlocks/Standard/firelock-base.rsi
+    snapCardinals: true # Maristation - Would look odd if snapCardinals is false.
+    sprite: _Maristation/Structures/Doors/Airlocks/Standard/firelock-base.rsi # Mari
     layers:
     - state: closed
       map: ["enum.DoorVisualLayers.Base"]
     - state: closed_unlit
       shader: unshaded
-      sprite: Structures/Doors/Airlocks/Effects/airlock-effects-firelock.rsi
+      sprite: _Maristation/Structures/Doors/Airlocks/Effects/airlock-effects-firelock.rsi # Mari
       map: ["enum.DoorVisualLayers.BaseUnlit"]
       visible: false
     - state: welded
-      sprite: Structures/Doors/Airlocks/Effects/airlock-effects-firelock.rsi
+      sprite: _Maristation/Structures/Doors/Airlocks/Effects/airlock-effects-firelock.rsi # Mari
       map: ["enum.WeldableLayers.BaseWelded"]
     - state: bolted_unlit
       shader: unshaded
-      sprite: Structures/Doors/Airlocks/Effects/airlock-effects-firelock.rsi
+      sprite: _Maristation/Structures/Doors/Airlocks/Effects/airlock-effects-firelock.rsi # Mari
       map: ["enum.DoorVisualLayers.BaseBolted"]
       visible: false
     - state: panel_open
-      sprite: Structures/Doors/Airlocks/Effects/airlock-effects.rsi
+      sprite: _Maristation/Structures/Doors/Airlocks/Effects/airlock-effects-firelock.rsi # Mari
       map: ["enum.WiresVisualLayers.MaintenancePanel"]
     - state: pressure_unlit
       visible: false
       shader: unshaded
-      sprite: Structures/Doors/Airlocks/Effects/airlock-effects-firelock.rsi
+      sprite: _Maristation/Structures/Doors/Airlocks/Effects/airlock-effects-firelock.rsi # Mari
       map: ["enum.FirelockVisualLayersPressure.Base"]
     - state: temperature_unlit
       visible: false
       shader: unshaded
-      sprite: Structures/Doors/Airlocks/Effects/airlock-effects-firelock.rsi
+      sprite: _Maristation/Structures/Doors/Airlocks/Effects/airlock-effects-firelock.rsi # Mari
       map: ["enum.FirelockVisualLayersTemperature.Base"]
   - type: GenericVisualizer
     visuals:
@@ -187,7 +188,7 @@
   name: glass firelock
   components:
     - type: Sprite
-      sprite: Structures/Doors/Airlocks/Glass/firelock-base.rsi
+      sprite: _Maristation/Structures/Doors/Airlocks/Glass/firelock-base.rsi # Mari
     - type: Occluder
       enabled: false
     - type: Fixtures
