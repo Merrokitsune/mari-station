@@ -5,9 +5,9 @@
   description: A sheet of metal, used often on the station in various applications.
   components:
   - type: Sprite
-    sprite: _Funkystation/Objects/Materials/Sheets/metal.rsi #Funky resprite
+    sprite: _Maristation/Objects/Materials/Sheets/metal.rsi #Mari resprite
   - type: Item
-    sprite: _Funkystation/Objects/Materials/Sheets/metal.rsi #Funky resprite
+    sprite: _Maristation/Objects/Materials/Sheets/metal.rsi #Mari resprite
   - type: Tag
     tags:
     - Sheet
