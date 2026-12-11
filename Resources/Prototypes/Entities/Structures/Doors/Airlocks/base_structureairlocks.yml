@@ -89,9 +89,9 @@
       types:
         Blunt: 15
     openSound:
-      path: /Audio/_Funkystation/Machines/airlock_open.ogg #funky
+      path: /Audio/_Maristation/Machines/airlock_open.ogg #mari
     closeSound:
-      path: /Audio/Machines/airlock_close.ogg
+      path: /Audio/_Maristation/Machines/airlock_close.ogg #mari
     denySound:
       path: /Audio/Machines/airlock_deny.ogg
   - type: Weldable
