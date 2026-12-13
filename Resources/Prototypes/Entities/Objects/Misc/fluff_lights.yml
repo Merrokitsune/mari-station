@@ -61,7 +61,7 @@
   description: A light emitting device.
   components:
   - type: Sprite
-    sprite: _Funkystation/Objects/Misc/Lights/lamp.rsi # Funky
+    sprite: _Maristation/Objects/Misc/Lights/lamp.rsi # Mari
     layers:
       - state: lamp
         map: [ "base" ]
@@ -70,7 +70,7 @@
         visible: false
         map: [ "light" ]
   - type: Item
-    sprite: _Funkystation/Objects/Misc/Lights/lamp.rsi # Funky
+    sprite: _Maristation/Objects/Misc/Lights/lamp.rsi # Mari
   - type: HolidayVisuals
     holidays:
       festive:
