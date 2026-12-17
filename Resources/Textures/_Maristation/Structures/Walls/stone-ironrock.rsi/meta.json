@@ -1,0 +1,46 @@
+{
+    "version": 1,
+    "license": "CC-BY-SA-3.0",
+    "copyright": "Taken from tgstation at commits https://github.com/tgstation/tgstation/commit/ea7ca65ab3ca0eadd8bc809b6ac7b2cc1904ea22, https://github.com/tgstation/tgstation/commit/b890a512ee98b09166aa556d22f1caf7ff4f1d02; and edited by Merrokitsune.",
+    "size": {
+        "x": 40,
+        "y": 40
+    },
+    "states": [
+        {
+            "name": "full"
+        },
+        {
+            "name": "stone0",
+            "directions": 4
+        },
+        {
+            "name": "stone1",
+            "directions": 4
+        },
+        {
+            "name": "stone2",
+            "directions": 4
+        },
+        {
+            "name": "stone3",
+            "directions": 4
+        },
+        {
+            "name": "stone4",
+            "directions": 4
+        },
+        {
+            "name": "stone5",
+            "directions": 4
+        },
+        {
+            "name": "stone6",
+            "directions": 4
+        },
+        {
+            "name": "stone7",
+            "directions": 4
+        }
+    ]
+}
