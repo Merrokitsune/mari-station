@@ -37,3 +37,22 @@
   id: FloorTileWhiteMaintPlastic
   name: stack-white-steel-maint-floor-plastic
   spawn: FloorTileItemTechmaintWhitePlastic
+
+## Techfloors
+- type: stack
+  parent: BaseTileStack
+  id: FloorTileTechfloor
+  name: stack-tech-floor
+  spawn: FloorTileItemTechfloor
+
+- type: stack
+  parent: BaseTileStack
+  id: FloorTileTechfloorDark
+  name: stack-tech-floor-dark
+  spawn: FloorTileItemTechfloorDark
+
+- type: stack
+  parent: BaseTileStack
+  id: FloorTileTechdiamondDark
+  name: stack-tech-diamond-dark
+  spawn: FloorTileItemTechdiamondDark
