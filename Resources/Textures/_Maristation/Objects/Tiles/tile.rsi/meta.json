@@ -339,6 +339,15 @@
         },
         {
             "name": "checker-mime"
+        },
+        {
+            "name": "tech-floor"
+        },
+        {
+            "name": "tech-floor-dark"
+        },
+        {
+            "name": "tech-diamond-dark"
         }
     ]
 }
