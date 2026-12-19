@@ -673,10 +673,10 @@
   name: sandstone
   components:
   - type: Icon
-    sprite: Structures/Walls/stone-sand.rsi
+    sprite: _Maristation/Structures/Walls/stone-sand.rsi # Mari
     state: full
   - type: Sprite
-    sprite: Structures/Walls/stone-sand.rsi
+    sprite: _Maristation/Structures/Walls/stone-sand.rsi # Mari
 
 - type: entity
   parent: [ BaseVeinCoal, WallRockSand ]
