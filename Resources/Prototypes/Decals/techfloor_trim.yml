@@ -1,0 +1,118 @@
+- type: decal
+  id: TechfloorTrimBox
+  tags: ["station", "markings"]
+  sprite:
+    sprite: _Maristation/Decals/techfloor_trim.rsi # Mari
+    state: tech_box
+
+- type: decal
+  id: TechfloorTrimCornerNe
+  tags: ["station", "markings"]
+  sprite:
+    sprite: _Maristation/Decals/techfloor_trim.rsi # Mari
+    state: tech_corner_ne
+
+- type: decal
+  id: TechfloorTrimCornerSe
+  tags: ["station", "markings"]
+  sprite:
+    sprite: _Maristation/Decals/techfloor_trim.rsi # Mari
+    state: tech_corner_se
+
+- type: decal
+  id: TechfloorTrimCornerNw
+  tags: ["station", "markings"]
+  sprite:
+    sprite: _Maristation/Decals/techfloor_trim.rsi # Mari
+    state: tech_corner_nw
+
+- type: decal
+  id: TechfloorTrimCornerSw
+  tags: ["station", "markings"]
+  sprite:
+    sprite: _Maristation/Decals/techfloor_trim.rsi # Mari
+    state: tech_corner_sw
+
+- type: decal
+  id: TechfloorTrimInnerNe
+  tags: ["station", "markings"]
+  sprite:
+    sprite: _Maristation/Decals/techfloor_trim.rsi # Mari
+    state: tech_inner_ne
+
+- type: decal
+  id: TechfloorTrimInnerSe
+  tags: ["station", "markings"]
+  sprite:
+    sprite: _Maristation/Decals/techfloor_trim.rsi # Mari
+    state: tech_inner_se
+
+- type: decal
+  id: TechfloorTrimInnerNw
+  tags: ["station", "markings"]
+  sprite:
+    sprite: _Maristation/Decals/techfloor_trim.rsi # Mari
+    state: tech_inner_nw
+
+- type: decal
+  id: TechfloorTrimInnerSw
+  tags: ["station", "markings"]
+  sprite:
+    sprite: _Maristation/Decals/techfloor_trim.rsi # Mari
+    state: tech_inner_sw
+
+- type: decal
+  id: TechfloorTrimEndN
+  tags: ["station", "markings"]
+  sprite:
+    sprite: _Maristation/Decals/techfloor_trim.rsi # Mari
+    state: tech_end_n
+
+- type: decal
+  id: TechfloorTrimEndE
+  tags: ["station", "markings"]
+  sprite:
+    sprite: _Maristation/Decals/techfloor_trim.rsi # Mari
+    state: tech_end_e
+
+- type: decal
+  id: TechfloorTrimEndS
+  tags: ["station", "markings"]
+  sprite:
+    sprite: _Maristation/Decals/techfloor_trim.rsi # Mari
+    state: tech_end_s
+
+- type: decal
+  id: TechfloorTrimEndW
+  tags: ["station", "markings"]
+  sprite:
+    sprite: _Maristation/Decals/techfloor_trim.rsi # Mari
+    state: tech_end_w
+
+- type: decal
+  id: TechfloorTrimLineN
+  tags: ["station", "markings"]
+  sprite:
+    sprite: _Maristation/Decals/techfloor_trim.rsi # Mari
+    state: tech_line_n
+
+- type: decal
+  id: TechfloorTrimLineE
+  tags: ["station", "markings"]
+  sprite:
+    sprite: _Maristation/Decals/techfloor_trim.rsi # Mari
+    state: tech_line_e
+
+- type: decal
+  id: TechfloorTrimLineS
+  tags: ["station", "markings"]
+  sprite:
+    sprite: _Maristation/Decals/techfloor_trim.rsi # Mari
+    state: tech_line_s
+
+- type: decal
+  id: TechfloorTrimLineW
+  tags: ["station", "markings"]
+  sprite:
+    sprite: _Maristation/Decals/techfloor_trim.rsi # Mari
+    state: tech_line_w
