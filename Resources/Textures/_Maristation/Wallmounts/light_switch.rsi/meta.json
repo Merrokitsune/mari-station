@@ -1,0 +1,40 @@
+{
+    "version": 1,
+    "license": "CC-BY-SA-3.0",
+    "copyright": "Taken from tgstation at commit https://github.com/tgstation/tgstation/commit/0b0f8b6f8c419d834b09431350fbbe3c3a0e005e",
+    "source": "https://github.com/tgstation/tgstation/blob/0b0f8b6f8c419d834b09431350fbbe3c3a0e005e/icons/obj/power.dmi",
+    "size": {
+        "x": 32,
+        "y": 32
+    },
+    "states": [
+        {
+            "name": "base",
+            "directions": 4
+        },
+        {
+            "name": "button",
+            "directions": 4
+        },
+        {
+            "name": "button-unshaded",
+            "directions": 4
+        },
+        {
+            "name": "on",
+            "directions": 4
+        },
+        {
+            "name": "on-unshaded",
+            "directions": 4
+        },
+        {
+            "name": "off",
+            "directions": 4
+        },
+        {
+            "name": "off-unshaded",
+            "directions": 4
+        }
+    ]
+}

@@ -1,0 +1,40 @@
+{
+    "version": 1,
+    "license": "CC-BY-SA-3.0",
+    "copyright": "Taken from tgstation at commit https://github.com/tgstation/tgstation/commit/440809af9badfd274bc7aa172e393752694980b7 and edited by Merrokitsune.",
+    "source": "https://github.com/tgstation/tgstation/blob/440809af9badfd274bc7aa172e393752694980b7/icons/obj/buttons.dmi",
+    "size": {
+        "x": 32,
+        "y": 32
+    },
+    "states": [
+        {
+            "name": "base",
+            "directions": 4
+        },
+        {
+            "name": "lock-locked",
+            "directions": 4
+        },
+        {
+            "name": "lock-unlocked",
+            "directions": 4
+        },
+        {
+            "name": "lock-locked-unshaded",
+            "directions": 4
+        },
+        {
+            "name": "lock-unlocked-unshaded",
+            "directions": 4
+        },
+        {
+            "name": "button",
+            "directions": 4
+        },
+        {
+            "name": "button-unshaded",
+            "directions": 4
+        }
+    ]
+}
