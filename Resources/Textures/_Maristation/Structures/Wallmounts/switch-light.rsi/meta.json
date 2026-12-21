@@ -9,32 +9,25 @@
     },
     "states": [
         {
-            "name": "base",
-            "directions": 4
+            "name": "base"
         },
         {
-            "name": "button",
-            "directions": 4
+            "name": "button"
         },
         {
-            "name": "button-unshaded",
-            "directions": 4
+            "name": "button-unshaded"
         },
         {
-            "name": "on",
-            "directions": 4
+            "name": "on"
         },
         {
-            "name": "on-unshaded",
-            "directions": 4
+            "name": "on-unshaded"
         },
         {
-            "name": "off",
-            "directions": 4
+            "name": "off"
         },
         {
-            "name": "off-unshaded",
-            "directions": 4
+            "name": "off-unshaded"
         }
     ]
 }

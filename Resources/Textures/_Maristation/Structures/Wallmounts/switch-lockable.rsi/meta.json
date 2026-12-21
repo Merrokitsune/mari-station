@@ -9,32 +9,25 @@
     },
     "states": [
         {
-            "name": "base",
-            "directions": 4
+            "name": "base"
         },
         {
-            "name": "lock-locked",
-            "directions": 4
+            "name": "lock-locked"
         },
         {
-            "name": "lock-unlocked",
-            "directions": 4
+            "name": "lock-unlocked"
         },
         {
-            "name": "lock-locked-unshaded",
-            "directions": 4
+            "name": "lock-locked-unshaded"
         },
         {
-            "name": "lock-unlocked-unshaded",
-            "directions": 4
+            "name": "lock-unlocked-unshaded"
         },
         {
-            "name": "button",
-            "directions": 4
+            "name": "button"
         },
         {
-            "name": "button-unshaded",
-            "directions": 4
+            "name": "button-unshaded"
         }
     ]
 }
