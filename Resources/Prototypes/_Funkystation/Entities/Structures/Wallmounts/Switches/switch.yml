@@ -746,7 +746,7 @@
   - type: Sprite
     offset: -0.315, 0 # Maristation - used to be -0.315, -0.25
     drawdepth: SmallObjects
-    sprite: Structures/Wallmounts/switch-frame.rsi
+    sprite: _Maristation/Structures/Wallmounts/switch-frame.rsi # Mari
     state: grey
   - type: Clickable
   - type: WallMount
@@ -800,7 +800,7 @@
   - type: Sprite
     offset: 0.315, 0 # Maristation - used to be -0.315, -0.25
     drawdepth: SmallObjects
-    sprite: Structures/Wallmounts/switch-frame.rsi
+    sprite: _Maristation/Structures/Wallmounts/switch-frame.rsi # Mari
     state: grey
   - type: Clickable
   - type: WallMount
