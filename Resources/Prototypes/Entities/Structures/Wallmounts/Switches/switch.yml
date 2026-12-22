@@ -114,7 +114,7 @@
   - type: Sprite
     offset: 0, 0 # Maristation - Used to be 0, -0.25
     drawdepth: WallMountedItems
-    sprite: Maristation/Structures/Wallmounts/switch.rsi # Mari
+    sprite: _Maristation/Structures/Wallmounts/switch.rsi # Mari
     layers:
     - state: base
     - map: [ "shaded" ]
