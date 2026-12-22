@@ -289,10 +289,10 @@
   description: A rocky asteroid.
   components:
   - type: Icon
-    sprite: Structures/Walls/stone.rsi
+    sprite: _Maristation/Structures/Walls/stone.rsi # Mari
     state: full
   - type: Sprite
-    sprite: Structures/Walls/stone.rsi
+    sprite: _Maristation/Structures/Walls/stone.rsi # Mari
 
 - type: entity
   parent: [ BaseAsteroidRockVisuals, BaseAsteroidRock, BaseAsteroidDestructible ]
@@ -405,10 +405,10 @@
   description: A rocky asteroid.
   components:
   - type: Icon
-    sprite: Structures/Walls/stone-ironrock.rsi
+    sprite: _Maristation/Structures/Walls/stone-ironrock.rsi # Mari
     state: full
   - type: Sprite
-    sprite: Structures/Walls/stone-ironrock.rsi
+    sprite: _Maristation/Structures/Walls/stone-ironrock.rsi # Mari
 
 - type: entity
   parent: [ BaseIronRockVisuals, BaseAsteroidRock, BaseAsteroidDestructible ]
@@ -493,11 +493,11 @@
     index: 0
     base: stone
   - type: Icon
-    sprite: Structures/Walls/stone-dirt.rsi
+    sprite: _Maristation/Structures/Walls/stone-dirt.rsi # Mari
     state: full
   - type: MiningScannerViewable
   - type: Sprite
-    sprite: Structures/Walls/stone-dirt.rsi
+    sprite: _Maristation/Structures/Walls/stone-dirt.rsi # Mari
 
 # Ore veins
 - type: entity
@@ -619,10 +619,10 @@
   name: snowdrift
   components:
   - type: Icon
-    sprite: Structures/Walls/stone-snow.rsi
+    sprite: _Maristation/Structures/Walls/stone-snow.rsi # Mari
     state: full
   - type: Sprite
-    sprite: Structures/Walls/stone-snow.rsi
+    sprite: _Maristation/Structures/Walls/stone-snow.rsi # Mari
 
 - type: entity
   parent: [ BaseVeinCoal, WallRockSnow ]
@@ -673,10 +673,10 @@
   name: sandstone
   components:
   - type: Icon
-    sprite: Structures/Walls/stone-sand.rsi
+    sprite: _Maristation/Structures/Walls/stone-sand.rsi # Mari
     state: full
   - type: Sprite
-    sprite: Structures/Walls/stone-sand.rsi
+    sprite: _Maristation/Structures/Walls/stone-sand.rsi # Mari
 
 - type: entity
   parent: [ BaseVeinCoal, WallRockSand ]

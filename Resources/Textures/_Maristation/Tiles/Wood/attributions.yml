@@ -1,0 +1,19 @@
+- files:
+  - wood.png
+  - wood-broken.png
+  - wood-tile.png
+  license: "CC-BY-SA-3.0"
+  copyright: "Taken from tgstation at commits https://github.com/tgstation/tgstation/commit/44882fd3529fca1dc2a0e92de83c2338ee3e24fb and https://github.com/tgstation/tgstation/commit/09143755e0d4447bc0e777181f306e96d492d689, and modified by Merrokitsune with inspiration, palette, and certain parts taken from tgstation at commit https://github.com/tgstation/tgstation/commit/d8fcb3576f8dc7dfd61d57dfa260dd293e752ee4."
+  source: "https://github.com/Imaginos16/tgstation/blob/4fb4bed609d1738646a63c5e9e01526b43a46f78/icons/turf/floors.dmi"
+
+- files:
+  - wood-large.png
+  license: "CC-BY-SA-3.0"
+  copyright: "Taken from tgstation at commits https://github.com/tgstation/tgstation/commit/44882fd3529fca1dc2a0e92de83c2338ee3e24fb and https://github.com/tgstation/tgstation/commit/09143755e0d4447bc0e777181f306e96d492d689, and modified by Merrokitsune with inspiration, and palette taken from tgstation at commit https://github.com/tgstation/tgstation/commit/d8fcb3576f8dc7dfd61d57dfa260dd293e752ee4."
+  source: "https://github.com/Imaginos16/tgstation/blob/c1e53df16fbb8174afc2072c1764ed10041698f7/icons/turf/floors.dmi"
+
+- files:
+  - wood-herringbone.png
+  license: "CC-BY-SA-3.0"
+  copyright: "Taken from tgstation at commit https://github.com/tgstation/tgstation/commit/44882fd3529fca1dc2a0e92de83c2338ee3e24fb and https://github.com/tgstation/tgstation/commit/09143755e0d4447bc0e777181f306e96d492d689, and modified by Merrokitsune with inspiration, palette, and certain parts taken from tgstation at commit https://github.com/tgstation/tgstation/commit/d8fcb3576f8dc7dfd61d57dfa260dd293e752ee4."
+  source: "https://github.com/Imaginos16/tgstation/blob/347cec09ef758ff8389e60751f2f1b80668bc054/icons/turf/floors.dmi"

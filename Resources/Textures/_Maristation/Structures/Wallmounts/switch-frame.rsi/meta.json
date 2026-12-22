@@ -1,0 +1,27 @@
+{
+    "version": 1,
+    "license": "CC-BY-SA-4.0",
+    "copyright": "By AftrLite (GitHub), and modified by Merrokitsune.",
+    "source": "https://github.com/space-wizards/space-station-14/tree/4645e40b607ac25eac742c5423c40260006b0856/Resources/Textures/Structures/Wallmounts/switch-frame.rsi",
+    "size": {
+        "x": 32,
+        "y": 32
+    },
+    "states": [
+        {
+            "name": "caution"
+        },
+        {
+            "name": "caution-security"
+        },
+        {
+            "name": "white"
+        },
+        {
+            "name": "grey"
+        },
+        {
+            "name": "janitor"
+        }
+    ]
+}

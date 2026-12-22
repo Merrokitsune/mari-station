@@ -27,8 +27,8 @@
   id: FloorWood
   parent: BaseStationTile
   name: tiles-wood
-  sprite: /Textures/_Funkystation/Tiles/wood.png # Funky
-  variants: 4
+  sprite: /Textures/_Maristation/Tiles/Wood/wood.png # Mari
+  variants: 1 # Mari
   footstepSounds:
     collection: FootstepWood
   barestepSounds:
@@ -297,8 +297,8 @@
   id: FloorWoodTile
   parent: BaseStationTile
   name: tiles-wood2
-  sprite: /Textures/_Funkystation/Tiles/wood_tile.png # Funky
-  variants: 4
+  sprite: /Textures/_Maristation/Tiles/Wood/wood-tile.png # Mari
+  variants: 1 # Mari
   footstepSounds:
     collection: FootstepWood
   barestepSounds:
@@ -309,7 +309,7 @@
   id: FloorBrokenWood
   parent: BaseStationTile
   name: tiles-wood3
-  sprite: /Textures/_Funkystation/Tiles/wood_broken.png # Funky
+  sprite: /Textures/_Maristation/Tiles/Wood/wood-broken.png # Mari
   variants: 7
   footstepSounds:
     collection: FootstepWood
@@ -321,7 +321,7 @@
   id: FloorWoodLarge
   parent: BaseStationTile
   name: tiles-wood-large
-  sprite: /Textures/Tiles/Wood/wood-large.png
+  sprite: /Textures/_Maristation/Tiles/Wood/wood-large.png # Mari
   footstepSounds:
     collection: FootstepWood
   barestepSounds:

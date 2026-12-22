@@ -1,0 +1,62 @@
+{
+    "version": 1,
+    "license": "CC0-1.0",
+    "copyright": "Taken from baystation at commit https://github.com/Baystation12/Baystation12/commit/2b812da425eb004aaf866b9459c0735890475a58, tech_box and tech_end variants made by Merrokitsune.",
+    "size": {
+        "x": 32,
+        "y": 32
+    },
+    "states": [
+        {
+            "name": "tech_box"
+        },
+        {
+            "name": "tech_corner_ne"
+        },
+        {
+            "name": "tech_corner_se"
+        },
+        {
+            "name": "tech_corner_nw"
+        },
+        {
+            "name": "tech_corner_sw"
+        },
+        {
+            "name": "tech_end_n"
+        },
+        {
+            "name": "tech_end_e"
+        },
+        {
+            "name": "tech_end_s"
+        },
+        {
+            "name": "tech_end_w"
+        },
+        {
+            "name": "tech_line_n"
+        },
+        {
+            "name": "tech_line_e"
+        },
+        {
+            "name": "tech_line_s"
+        },
+        {
+            "name": "tech_line_w"
+        },
+        {
+            "name": "tech_inner_ne"
+        },
+        {
+            "name": "tech_inner_se"
+        },
+        {
+            "name": "tech_inner_nw"
+        },
+        {
+            "name": "tech_inner_sw"
+        }
+    ]
+}

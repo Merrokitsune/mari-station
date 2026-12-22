@@ -850,3 +850,47 @@
     - FloorTechMaintWhitePlastic
   - type: Stack
     stackType: FloorTileWhiteMaintPlastic
+
+#### TECHFLOOR
+
+- type: entity
+  parent: FloorTileItemSteel
+  id: FloorTileItemTechfloor
+  name: techfloor tile
+  components:
+  - type: Sprite
+    state: tech-floor
+  - type: FloorTile
+    outputs:
+    - Plating
+    - FloorTechfloor
+  - type: Stack
+    stackType: FloorTileTechfloor
+
+- type: entity
+  parent: FloorTileItemSteel
+  id: FloorTileItemTechfloorDark
+  name: dark techfloor tile
+  components:
+  - type: Sprite
+    state: tech-floor-dark
+  - type: FloorTile
+    outputs:
+    - Plating
+    - FloorTechfloorDark
+  - type: Stack
+    stackType: FloorTileTechfloorDark
+
+- type: entity
+  parent: FloorTileItemSteel
+  id: FloorTileItemTechdiamondDark
+  name: dark techdiamond tile
+  components:
+  - type: Sprite
+    state: tech-diamond-dark
+  - type: FloorTile
+    outputs:
+    - Plating
+    - FloorTechdiamondDark
+  - type: Stack
+    stackType: FloorTileTechdiamondDark

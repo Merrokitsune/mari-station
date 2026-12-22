@@ -5,7 +5,7 @@
   suffix: Left
   components:
   - type: Sprite
-    offset: -0.315, -0.25
+    offset: -0.315, 0 # Maristation - used to be -0.315, -0.25
   - type: Construction
     graph: SignalButtonGraphAlt1
     node: SignalButtonNode
@@ -16,7 +16,7 @@
   suffix: Left
   components:
   - type: Sprite
-    offset: -0.315, -0.25
+    offset: -0.315, 0 # Maristation - used to be -0.315, -0.25
   - type: Construction
     graph: SignalButtonGraphAlt1
     node: SignalButtonNode
@@ -27,7 +27,7 @@
   suffix: Right
   components:
   - type: Sprite
-    offset: 0.315, -0.25
+    offset: 0.315, 0 # Maristation - used to be -0.315, -0.25
   - type: Construction
     graph: SignalButtonGraphAlt2
     node: SignalButtonNode
@@ -38,7 +38,7 @@
   suffix: Right
   components:
   - type: Sprite
-    offset: 0.315, -0.25
+    offset: 0.315, 0 # Maristation - used to be -0.315, -0.25
   - type: Construction
     graph: SignalButtonGraphAlt2
     node: SignalButtonNode
@@ -49,6 +49,11 @@
   id: GenericLightSwitch
   name: light switch
   description: Save a watt, turn them off!
+  # \/\/ Maristation Start.
+  components:
+    - type: Sprite
+      sprite: _Maristation/Structures/Wallmounts/switch-light.rsi # Mari
+  # /\/\ Maristation End.
 
 - type: entity
   parent: GenericLightSwitch
@@ -56,7 +61,7 @@
   suffix: Left
   components:
     - type: Sprite
-      offset: -0.315, -0.25
+      offset: -0.315, 0 # Maristation - used to be -0.315, -0.25
 
 - type: entity
   parent: GenericLightSwitch
@@ -64,7 +69,7 @@
   suffix: Right
   components:
     - type: Sprite
-      offset: 0.315, -0.25
+      offset: 0.315, 0 # Maristation - used to be -0.315, -0.25
 
 - type: entity
   parent: SignalSwitch
@@ -72,6 +77,11 @@
   name: light switch
   description: Time for some shut eye.
   suffix: Bedroom
+  # \/\/ Maristation Start.
+  components:
+    - type: Sprite
+      sprite: _Maristation/Structures/Wallmounts/switch-light.rsi # Mari
+  # /\/\ Maristation End.
 
 - type: entity
   parent: BedroomLightSwitch
@@ -79,7 +89,7 @@
   suffix: Bedroom, Left
   components:
     - type: Sprite
-      offset: -0.315, -0.25
+      offset: -0.315, 0 # Maristation - used to be -0.315, -0.25
 
 - type: entity
   parent: BedroomLightSwitch
@@ -87,13 +97,18 @@
   suffix: Bedroom, Right
   components:
     - type: Sprite
-      offset: 0.315, -0.25
+      offset: 0.315, 0 # Maristation - used to be -0.315, -0.25
 
 - type: entity
   parent: SignalSwitch
   id: JaniLightSwitch
   name: janitorial light switch
   description: Switch to alert the janitor to messes in your department.
+  # \/\/ Maristation Start.
+  components:
+    - type: Sprite
+      sprite: _Maristation/Structures/Wallmounts/switch-light.rsi # Mari
+  # /\/\ Maristation End.
 
 - type: entity
   parent: JaniLightSwitch
@@ -101,7 +116,7 @@
   suffix: Left
   components:
     - type: Sprite
-      offset: -0.315, -0.25
+      offset: -0.315, 0 # Maristation - used to be -0.315, -0.25
 
 - type: entity
   parent: JaniLightSwitch
@@ -109,7 +124,7 @@
   suffix: Right
   components:
     - type: Sprite
-      offset: 0.315, -0.25
+      offset: 0.315, 0 # Maristation - used to be -0.315, -0.25
 
 - type: entity
   parent: SignalSwitch
@@ -123,7 +138,7 @@
   suffix: Left
   components:
     - type: Sprite
-      offset: -0.315, -0.25
+      offset: -0.315, 0 # Maristation - used to be -0.315, -0.25
 
 - type: entity
   parent: BlastDoorSwitch
@@ -131,7 +146,7 @@
   suffix: Right
   components:
     - type: Sprite
-      offset: 0.315, -0.25
+      offset: 0.315, 0 # Maristation - used to be -0.315, -0.25
 
 - type: entity
   parent: SignalSwitch
@@ -145,7 +160,7 @@
   suffix: Left
   components:
     - type: Sprite
-      offset: -0.315, -0.25
+      offset: -0.315, 0 # Maristation - used to be -0.315, -0.25
 
 - type: entity
   parent: ShutterSwitch
@@ -153,7 +168,7 @@
   suffix: Right
   components:
     - type: Sprite
-      offset: 0.315, -0.25
+      offset: 0.315, 0 # Maristation - used to be -0.315, -0.25
 
 # lockable buttons alt offset
 - type: entity
@@ -165,7 +180,7 @@
     - type: Lock
     - type: AccessReader
     - type: Sprite
-      offset: -0.315, -0.25
+      offset: -0.315, 0 # Maristation - used to be -0.315, -0.25
       drawdepth: WallMountedItems
       sprite: Structures/Wallmounts/switch-lockable.rsi
       layers:
@@ -446,7 +461,7 @@
     - type: Lock
     - type: AccessReader
     - type: Sprite
-      offset: 0.315, -0.25
+      offset: 0.315, 0 # Maristation - used to be -0.315, -0.25
       drawdepth: WallMountedItems
       sprite: Structures/Wallmounts/switch-lockable.rsi
       layers:
@@ -729,9 +744,9 @@
     mode: SnapgridCenter
   components:
   - type: Sprite
-    offset: -0.315, -0.25
+    offset: -0.315, 0 # Maristation - used to be -0.315, -0.25
     drawdepth: SmallObjects
-    sprite: Structures/Wallmounts/switch-frame.rsi
+    sprite: _Maristation/Structures/Wallmounts/switch-frame.rsi # Mari
     state: grey
   - type: Clickable
   - type: WallMount
@@ -783,9 +798,9 @@
     mode: SnapgridCenter
   components:
   - type: Sprite
-    offset: 0.315, -0.25
+    offset: 0.315, 0 # Maristation - used to be -0.315, -0.25
     drawdepth: SmallObjects
-    sprite: Structures/Wallmounts/switch-frame.rsi
+    sprite: _Maristation/Structures/Wallmounts/switch-frame.rsi # Mari
     state: grey
   - type: Clickable
   - type: WallMount

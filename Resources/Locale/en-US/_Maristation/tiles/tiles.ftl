@@ -71,3 +71,8 @@ tiles-white-floor-vertical-slats-continuous-plastic = white plastic vertical con
 tiles-white-floor-squiggly-plastic = white plastic horizontal squiggly tile
 tiles-white-floor-squiggly-vertical-plastic = white plastic vertical squiggly tile
 tiles-techmaint-floor-white-plastic = white plastic maintenance floor
+
+### Techfloor
+tiles-tech-floor = techfloor tile
+tiles-tech-floor-dark = dark techfloor tile
+tiles-tech-diamond-dark = dark techdiamond tile

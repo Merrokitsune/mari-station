@@ -1,0 +1,47 @@
+{
+    "version": 1,
+    "license": "CC-BY-SA-3.0",
+    "copyright": "Taken from tgstation at commit https://github.com/tgstation/tgstation/commit/aab316700191fcfb46686bdac9ab3e7783512323#diff-aad0ffec1769086c04097e9a31a1667195dc8b5f96cb8d724b15221f829ccaf8. wood7 made by Merrokitsune using palette taken from tgstation at commit https://github.com/tgstation/tgstation/commit/aab316700191fcfb46686bdac9ab3e7783512323#diff-aad0ffec1769086c04097e9a31a1667195dc8b5f96cb8d724b15221f829ccaf8.",
+    "source": "https://github.com/tgstation/tgstation/blob/aab316700191fcfb46686bdac9ab3e7783512323/icons/turf/walls.dmi",
+    "size": {
+        "x": 32,
+        "y": 32
+    },
+    "states": [
+        {
+            "name": "wood0",
+            "directions": 4
+        },
+        {
+            "name": "wood1",
+            "directions": 4
+        },
+        {
+            "name": "wood2",
+            "directions": 4
+        },
+        {
+            "name": "wood3",
+            "directions": 4
+        },
+        {
+            "name": "wood4",
+            "directions": 4
+        },
+        {
+            "name": "wood5",
+            "directions": 4
+        },
+        {
+            "name": "wood6",
+            "directions": 4
+        },
+        {
+            "name": "wood7",
+            "directions": 4
+        },
+        {
+            "name": "full"
+        }
+    ]
+}
