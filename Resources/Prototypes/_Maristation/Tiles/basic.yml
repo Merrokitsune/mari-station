@@ -579,7 +579,7 @@
 - type: tile
   parent: BaseStationTile
   id: FloorTechdiamondDark
-  name: tiles-tech-floor-dark
+  name: tiles-tech-diamond-dark
   sprite: /Textures/_Maristation/Tiles/Basic/Techfloor/tech-diamond-dark.png
   variants: 1
   itemDrop: FloorTileItemTechdiamondDark
