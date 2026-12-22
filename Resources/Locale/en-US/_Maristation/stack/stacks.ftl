@@ -72,3 +72,8 @@ stack-white-steel-vertical-slats-tile-continuous-plastic = white plastic vertica
 stack-white-steel-squiggly-tile-plastic = white plastic horizontal squiggly tile
 stack-white-steel-squiggly-tile-vertical-plastic = white plastic vertical squiggly tile
 stack-white-steel-maint-floor-plastic = white plastic maint floor
+
+### Techfloor
+stack-tech-floor = techfloor tile
+stack-tech-floor-dark = dark techfloor tile
+stack-tech-diamond-dark = dark techdiamond tile
