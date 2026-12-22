@@ -3,6 +3,7 @@
 
   license: "CC-BY-SA-3.0"
   copyright: "Taken from Baystation at commit https://github.com/Baystation12/Baystation12/commit/2b812da425eb004aaf866b9459c0735890475a58 and edited by Merrokitsune."
+  source: "https://github.com/Baystation12/Baystation12/blob/2b812da425eb004aaf866b9459c0735890475a58/icons/turf/flooring/techfloor.dmi"
 
 - files:
   - tech-floor-dark.png
