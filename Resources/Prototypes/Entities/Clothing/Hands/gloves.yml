@@ -140,9 +140,9 @@
   description: Regal blue gloves, with a nice gold trim. Swanky.
   components:
   - type: Sprite
-    sprite: _Funkystation/Clothing/Hands/Gloves/captain.rsi #Funky
+    sprite: _Maristation/Clothing/Hands/Gloves/captain.rsi #Mari
   - type: Clothing
-    sprite: _Funkystation/Clothing/Hands/Gloves/captain.rsi #Funky
+    sprite: _Maristation/Clothing/Hands/Gloves/captain.rsi #Mari
   - type: Insulated
   - type: Fiber
     fiberMaterial: fibers-durathread
