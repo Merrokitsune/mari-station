@@ -204,7 +204,7 @@
   description: A door, leading to the lands of the spiders... or a spaced room.
   components:
   - type: Sprite
-    sprite: _Maristation/Structures/Doors/MaterialDoors/web-door.rsi # Mari
+    sprite: Structures/Doors/MaterialDoors/web-door.rsi
   - type: Door
     closeSound:
       path: /Audio/Effects/rustle1.ogg
