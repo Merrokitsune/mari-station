@@ -11,7 +11,7 @@
   - type: Rotatable
   - type: InteractionOutline
   - type: Sprite
-    sprite: Structures/Doors/MaterialDoors/silver-door.rsi
+    sprite: _Maristation/Structures/Doors/MaterialDoors/silver-door.rsi # Mari
     layers:
     - state: closed
       map: ["enum.DoorVisualLayers.Base"]
@@ -72,7 +72,7 @@
   name: plasma door
   components:
   - type: Sprite
-    sprite: Structures/Doors/MaterialDoors/plasma-door.rsi
+    sprite: _Maristation/Structures/Doors/MaterialDoors/plasma-door.rsi # Mari
   - type: Construction
     graph: DoorGraph
     node: plasmaDoor
@@ -99,7 +99,7 @@
   name: gold door
   components:
   - type: Sprite
-    sprite: Structures/Doors/MaterialDoors/gold-door.rsi
+    sprite: _Maristation/Structures/Doors/MaterialDoors/gold-door.rsi # Mari
   - type: Construction
     graph: DoorGraph
     node: goldDoor
@@ -120,7 +120,7 @@
   name: silver door
   components:
   - type: Sprite
-    sprite: Structures/Doors/MaterialDoors/silver-door.rsi
+    sprite: _Maristation/Structures/Doors/MaterialDoors/silver-door.rsi # Mari
   - type: Construction
     graph: DoorGraph
     node: silverDoor
@@ -143,7 +143,7 @@
   name: wooden door
   components:
   - type: Sprite
-    sprite: Structures/Doors/MaterialDoors/wood-door.rsi
+    sprite: _Maristation/Structures/Doors/MaterialDoors/wood-door.rsi # Mari
   - type: Door
     openSound:
       path: /Audio/Effects/door_open.ogg
@@ -173,7 +173,7 @@
   name: paper door
   components:
   - type: Sprite
-    sprite: Structures/Doors/MaterialDoors/paper-door.rsi
+    sprite: _Maristation/Structures/Doors/MaterialDoors/paper-door.rsi # Mari
   - type: Door
     openSound:
       path: /Audio/Effects/paperdoor_openclose.ogg
@@ -204,7 +204,7 @@
   description: A door, leading to the lands of the spiders... or a spaced room.
   components:
   - type: Sprite
-    sprite: Structures/Doors/MaterialDoors/web-door.rsi
+    sprite: _Maristation/Structures/Doors/MaterialDoors/web-door.rsi # Mari
   - type: Door
     closeSound:
       path: /Audio/Effects/rustle1.ogg
@@ -234,7 +234,7 @@
   name: cardboard door
   components:
   - type: Sprite
-    sprite: Structures/Doors/MaterialDoors/card-door.rsi
+    sprite: _Maristation/Structures/Doors/MaterialDoors/card-door.rsi # Mari
   - type: Door
     openSound:
       path: /Audio/Effects/card_drag.ogg
