@@ -1,5 +1,5 @@
 - type: entity
-  parent: Airlock
+  parent: AirlockService # Mari
   id: AirlockServiceLocked
   suffix: Service, Locked
   components:
@@ -8,8 +8,10 @@
       board: [ DoorElectronicsService ]
   - type: Wires
     layoutId: AirlockService
-  - type: Sprite
-    sprite: _Maristation/Structures/Doors/Airlocks/Standard/service-base.rsi # Mari
+  #\/\/ Maristation - No longer needed, due to already having prototype.
+  #- type: Sprite
+  #  sprite: _Maristation/Structures/Doors/Airlocks/Standard/service-base.rsi # Mari
+  #/\/\ Maristation - No longer needed, due to already having prototype.
 
 - type: entity
   parent: AirlockServiceLocked
@@ -452,7 +454,7 @@
 
 # Glass Airlocks
 - type: entity
-  parent: AirlockGlass
+  parent: AirlockServiceGlass # Mari
   id: AirlockServiceGlassLocked
   suffix: Service, Locked
   components:
