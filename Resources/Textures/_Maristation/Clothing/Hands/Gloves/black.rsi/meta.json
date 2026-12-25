@@ -1,0 +1,26 @@
+{
+  "version": 1,
+  "license": "CC-BY-SA-3.0",
+  "copyright": "Taken from tgstation at commit https://github.com/tgstation/tgstation/commit/1d985a81b22e602432667de0f9e8fd4c23cf6e72 with inhands from commit https://github.com/tgstation/tgstation/commit/5a2b8820880361134c7531aa4084fe500e80b6e1 and recolored by Merrokitsune in accordance to https://github.com/tgstation/tgstation/commit/1d985a81b22e602432667de0f9e8fd4c23cf6e72, icon edited by Merrokitsune.",
+  "size": {
+    "x": 32,
+    "y": 32
+  },
+  "states": [
+    {
+      "name": "icon"
+    },
+    {
+      "name": "equipped-HAND",
+      "directions": 4
+    },
+    {
+      "name": "inhand-left",
+      "directions": 4
+    },
+    {
+      "name": "inhand-right",
+      "directions": 4
+    }
+  ]
+}
