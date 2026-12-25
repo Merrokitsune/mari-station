@@ -48,9 +48,9 @@
   components:
   - type: FingerprintMask
   - type: Sprite
-    sprite: _Funkystation/Clothing/Hands/Gloves/insulated.rsi
+    sprite: _Maristation/Clothing/Hands/Gloves/insulated.rsi # Mari
   - type: Clothing
-    sprite: _Funkystation/Clothing/Hands/Gloves/insulated.rsi
+    sprite: _Maristation/Clothing/Hands/Gloves/insulated.rsi # Mari
   - type: ToolRefinable
     refineResult:
     - id: ClothingHandsGlovesFingerlessInsulated
@@ -103,7 +103,7 @@
   description: Regular yellow gloves that do not keep you from frying.
   components:
   - type: Sprite
-    sprite: _Funkystation/Clothing/Hands/Gloves/color.rsi
+    sprite: _Maristation/Clothing/Hands/Gloves/color.rsi # Mari
     layers:
     - state: icon
       color: "#EBE216"
@@ -116,7 +116,7 @@
       - state: inhand-right
         color: "#EBE216"
   - type: Clothing
-    sprite: _Funkystation/Clothing/Hands/Gloves/color.rsi
+    sprite: _Maristation/Clothing/Hands/Gloves/color.rsi # Mari
     clothingVisuals:
       gloves:
       - state: equipped-HAND

@@ -357,9 +357,9 @@
   description: Plain black gloves without fingertips for the hard working.
   components:
   - type: Sprite
-    sprite: _Funkystation/Clothing/Hands/Gloves/fingerless.rsi #Funky
+    sprite: _Maristation/Clothing/Hands/Gloves/fingerless.rsi #Mari
   - type: Clothing
-    sprite: _Funkystation/Clothing/Hands/Gloves/fingerless.rsi #Funky
+    sprite: _Maristation/Clothing/Hands/Gloves/fingerless.rsi #Mari
   - type: Fiber
     fiberMaterial: fibers-synthetic
     fiberColor: fibers-black
@@ -375,9 +375,9 @@
   description: Insulated gloves resistant to shocks, or at least they used to.
   components:
   - type: Sprite
-    sprite: _Funkystation/Clothing/Hands/Gloves/fingerlessinsuls.rsi #Funky
+    sprite: _Maristation/Clothing/Hands/Gloves/fingerlessinsuls.rsi #Mari
   - type: Clothing
-    sprite: _Funkystation/Clothing/Hands/Gloves/fingerlessinsuls.rsi #Funky
+    sprite: _Maristation/Clothing/Hands/Gloves/fingerlessinsuls.rsi #Mari
   - type: Fiber
     fiberMaterial: fibers-insulative
     fiberColor: fibers-yellow
