@@ -15,7 +15,7 @@
         volume: -2
         maxDistance: 5
   - type: Sprite
-    sprite: _Funkystation/Objects/Misc/stamps.rsi # Funky
+    sprite: _Maristation/Objects/Misc/stamps.rsi # Mari
     state: stamp-mime
   - type: Item
     size: Tiny

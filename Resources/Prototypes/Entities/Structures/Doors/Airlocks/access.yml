@@ -1,5 +1,5 @@
 - type: entity
-  parent: Airlock
+  parent: AirlockService # Mari
   id: AirlockServiceLocked
   suffix: Service, Locked
   components:
@@ -8,8 +8,10 @@
       board: [ DoorElectronicsService ]
   - type: Wires
     layoutId: AirlockService
-  - type: Sprite
-    sprite: _Maristation/Structures/Doors/Airlocks/Standard/service-base.rsi # Mari
+  #\/\/ Maristation - No longer needed, due to already having prototype.
+  #- type: Sprite
+  #  sprite: _Maristation/Structures/Doors/Airlocks/Standard/service-base.rsi # Mari
+  #/\/\ Maristation - No longer needed, due to already having prototype.
 
 - type: entity
   parent: AirlockServiceLocked
@@ -452,7 +454,7 @@
 
 # Glass Airlocks
 - type: entity
-  parent: AirlockGlass
+  parent: AirlockServiceGlass # Mari
   id: AirlockServiceGlassLocked
   suffix: Service, Locked
   components:
@@ -904,8 +906,10 @@
   id: AirlockMaintSalvageLocked
   suffix: Salvage, Locked
   components:
-  - type: Sprite
-    sprite: _Maristation/Structures/Doors/Airlocks/Standard/airlock-maints.rsi # Mari
+  #\/\/ Maristation - Unneeded.
+  #- type: Sprite
+  #  sprite: _Maristation/Structures/Doors/Airlocks/Standard/airlock-maints.rsi # Mari
+  #/\/\ Maristation - Unneeded.
   - type: ContainerFill
     containers:
       board: [ DoorElectronicsSalvage ]
@@ -918,8 +922,10 @@
   - type: ContainerFill
     containers:
       board: [ DoorElectronicsCargo ]
-  - type: Sprite
-    sprite: _Maristation/Structures/Doors/Airlocks/Standard/airlock-maints.rsi # Mari
+  #\/\/ Maristation - Unneeded.
+  #- type: Sprite
+  #  sprite: _Maristation/Structures/Doors/Airlocks/Standard/airlock-maints.rsi # Mari
+  #/\/\ Maristation - Unneeded.
 
 - type: entity
   parent: AirlockMaintCommand # Funkystation
@@ -929,8 +935,10 @@
   - type: ContainerFill
     containers:
       board: [ DoorElectronicsCommand ]
-  - type: Sprite
-    sprite: _Maristation/Structures/Doors/Airlocks/Standard/airlock-maints.rsi # Mari
+  #\/\/ Maristation - Unneeded.
+  #- type: Sprite
+  #  sprite: _Maristation/Structures/Doors/Airlocks/Standard/airlock-maints.rsi # Mari
+  #/\/\ Maristation - Unneeded.
 
 - type: entity
   parent: AirlockMaint
@@ -949,8 +957,10 @@
   - type: ContainerFill
     containers:
       board: [ DoorElectronicsEngineering ]
-  - type: Sprite
-    sprite: _Maristation/Structures/Doors/Airlocks/Standard/airlock-maints.rsi # Mari
+  #\/\/ Maristation - Unneeded.
+  #- type: Sprite
+  #  sprite: _Maristation/Structures/Doors/Airlocks/Standard/airlock-maints.rsi # Mari
+  #/\/\ Maristation - Unneeded.
 
 - type: entity
   parent: AirlockMaintAtmo # Funkystation
@@ -960,8 +970,10 @@
   - type: ContainerFill
     containers:
       board: [ DoorElectronicsAtmospherics ]
-  - type: Sprite
-    sprite: _Maristation/Structures/Doors/Airlocks/Standard/airlock-maints.rsi # Mari
+  #\/\/ Maristation - Unneeded.
+  #- type: Sprite
+  #  sprite: _Maristation/Structures/Doors/Airlocks/Standard/airlock-maints.rsi # Mari
+  #/\/\ Maristation - Unneeded.
 
 - type: entity
   parent: AirlockMaintServiceLocked
@@ -971,8 +983,10 @@
   - type: ContainerFill
     containers:
       board: [ DoorElectronicsBar ]
-  - type: Sprite
-    sprite: _Maristation/Structures/Doors/Airlocks/Standard/airlock-maints.rsi # Mari
+  #\/\/ Maristation - Unneeded.
+  #- type: Sprite
+  #  sprite: _Maristation/Structures/Doors/Airlocks/Standard/airlock-maints.rsi # Mari
+  #/\/\ Maristation - Unneeded.
 
 - type: entity
   parent: AirlockMaintServiceLocked
@@ -982,8 +996,10 @@
   - type: ContainerFill
     containers:
       board: [ DoorElectronicsBarKitchen ]
-  - type: Sprite
-    sprite: _Maristation/Structures/Doors/Airlocks/Standard/airlock-maints.rsi # Mari
+  #\/\/ Maristation - Unneeded.
+  #- type: Sprite
+  #  sprite: _Maristation/Structures/Doors/Airlocks/Standard/airlock-maints.rsi # Mari
+  #/\/\ Maristation - Unneeded.
 
 - type: entity
   parent: AirlockMaintServiceLocked
@@ -993,8 +1009,10 @@
   - type: ContainerFill
     containers:
       board: [ DoorElectronicsChapel ]
-  - type: Sprite
-    sprite: _Maristation/Structures/Doors/Airlocks/Standard/airlock-maints.rsi # Mari
+  #\/\/ Maristation - Unneeded.
+  #- type: Sprite
+  #  sprite: _Maristation/Structures/Doors/Airlocks/Standard/airlock-maints.rsi # Mari
+  #/\/\ Maristation - Unneeded.
 
 - type: entity
   parent: AirlockMaintHydro # Funkystation
@@ -1004,8 +1022,10 @@
   - type: ContainerFill
     containers:
       board: [ DoorElectronicsHydroponics ]
-  - type: Sprite
-    sprite: _Maristation/Structures/Doors/Airlocks/Standard/airlock-maints.rsi # Mari
+  #\/\/ Maristation - Unneeded.
+  #- type: Sprite
+  #  sprite: _Maristation/Structures/Doors/Airlocks/Standard/airlock-maints.rsi # Mari
+  #/\/\ Maristation - Unneeded.
 
 - type: entity
   parent: AirlockMaintServiceLocked
@@ -1015,8 +1035,10 @@
   - type: ContainerFill
     containers:
       board: [ DoorElectronicsJanitor ]
-  - type: Sprite
-    sprite: _Maristation/Structures/Doors/Airlocks/Standard/airlock-maints.rsi # Mari
+  #\/\/ Maristation - Unneeded.
+  #- type: Sprite
+  #  sprite: _Maristation/Structures/Doors/Airlocks/Standard/airlock-maints.rsi # Mari
+  #/\/\ Maristation - Unneeded.
 
 - type: entity
   parent: AirlockMaintServiceLocked
@@ -1026,8 +1048,10 @@
   - type: ContainerFill
     containers:
       board: [ DoorElectronicsLawyer ]
-  - type: Sprite
-    sprite: _Maristation/Structures/Doors/Airlocks/Standard/airlock-maints.rsi # Mari
+  #\/\/ Maristation - Unneeded.
+  #- type: Sprite
+  #  sprite: _Maristation/Structures/Doors/Airlocks/Standard/airlock-maints.rsi # Mari
+  #/\/\ Maristation - Unneeded.
 
 - type: entity
   parent: AirlockMaintService # Funkystation
@@ -1037,8 +1061,10 @@
   - type: ContainerFill
     containers:
       board: [ DoorElectronicsService ]
-  - type: Sprite
-    sprite: _Maristation/Structures/Doors/Airlocks/Standard/airlock-maints.rsi # Mari
+  #\/\/ Maristation - Unneeded.
+  #- type: Sprite
+  #  sprite: _Maristation/Structures/Doors/Airlocks/Standard/airlock-maints.rsi # Mari
+  #/\/\ Maristation - Unneeded.
 
 - type: entity
   parent: AirlockMaintServiceLocked
@@ -1048,8 +1074,10 @@
   - type: ContainerFill
     containers:
       board: [ DoorElectronicsTheatre ]
-  - type: Sprite
-    sprite: _Maristation/Structures/Doors/Airlocks/Standard/airlock-maints.rsi # Mari
+  #\/\/ Maristation - Unneeded.
+  #- type: Sprite
+  #  sprite: _Maristation/Structures/Doors/Airlocks/Standard/airlock-maints.rsi # Mari
+  #/\/\ Maristation - Unneeded.
 
 - type: entity
   parent: AirlockMaintServiceLocked
@@ -1059,8 +1087,10 @@
   - type: ContainerFill
     containers:
       board: [ DoorElectronicsServiceTheatre ]
-  - type: Sprite
-    sprite: _Maristation/Structures/Doors/Airlocks/Standard/airlock-maints.rsi # Mari
+  #\/\/ Maristation - Unneeded.
+  #- type: Sprite
+  #  sprite: _Maristation/Structures/Doors/Airlocks/Standard/airlock-maints.rsi # Mari
+  #/\/\ Maristation - Unneeded.
 
 - type: entity
   parent: AirlockMaintServiceLocked
@@ -1070,8 +1100,10 @@
   - type: ContainerFill
     containers:
       board: [ DoorElectronicsKitchen ]
-  - type: Sprite
-    sprite: _Maristation/Structures/Doors/Airlocks/Standard/airlock-maints.rsi # Mari
+  #\/\/ Maristation - Unneeded.
+  #- type: Sprite
+  #  sprite: _Maristation/Structures/Doors/Airlocks/Standard/airlock-maints.rsi # Mari
+  #/\/\ Maristation - Unneeded.
 
 - type: entity
   parent: AirlockMaintServiceLocked
@@ -1081,8 +1113,10 @@
   - type: ContainerFill
     containers:
       board: [ DoorElectronicsKitchenHydroponics ]
-  - type: Sprite
-    sprite: _Maristation/Structures/Doors/Airlocks/Standard/airlock-maints.rsi # Mari
+  #\/\/ Maristation - Unneeded.
+  #- type: Sprite
+  #  sprite: _Maristation/Structures/Doors/Airlocks/Standard/airlock-maints.rsi # Mari
+  #/\/\ Maristation - Unneeded.
 
 - type: entity
   parent: AirlockMaint
@@ -1101,8 +1135,10 @@
   - type: ContainerFill
     containers:
       board: [ DoorElectronicsMedical ]
-  - type: Sprite
-    sprite: _Maristation/Structures/Doors/Airlocks/Standard/airlock-maints.rsi # Mari
+  #\/\/ Maristation - Unneeded.
+  #- type: Sprite
+  #  sprite: _Maristation/Structures/Doors/Airlocks/Standard/airlock-maints.rsi # Mari
+  #/\/\ Maristation - Unneeded.
 
 - type: entity
   parent: AirlockMaintMedLocked
@@ -1112,8 +1148,10 @@
   - type: ContainerFill
     containers:
       board: [ DoorElectronicsMorgue ]
-  - type: Sprite
-    sprite: _Maristation/Structures/Doors/Airlocks/Standard/airlock-maints.rsi # Mari
+  #\/\/ Maristation - Unneeded.
+  #- type: Sprite
+  #  sprite: _Maristation/Structures/Doors/Airlocks/Standard/airlock-maints.rsi # Mari
+  #/\/\ Maristation - Unneeded.
 
 - type: entity
   parent: AirlockMaintChem # Funkystation
@@ -1123,8 +1161,10 @@
   - type: ContainerFill
     containers:
       board: [ DoorElectronicsChemistry ]
-  - type: Sprite
-    sprite: _Maristation/Structures/Doors/Airlocks/Standard/airlock-maints.rsi # Mari
+  #\/\/ Maristation - Unneeded.
+  #- type: Sprite
+  #  sprite: _Maristation/Structures/Doors/Airlocks/Standard/airlock-maints.rsi # Mari
+  #/\/\ Maristation - Unneeded.
 
 - type: entity
   parent: AirlockMaintRnD # Funkystation
@@ -1134,8 +1174,10 @@
   - type: ContainerFill
     containers:
       board: [ DoorElectronicsResearch ]
-  - type: Sprite
-    sprite: _Maristation/Structures/Doors/Airlocks/Standard/airlock-maints.rsi # Mari
+  #\/\/ Maristation - Unneeded.
+  #- type: Sprite
+  #  sprite: _Maristation/Structures/Doors/Airlocks/Standard/airlock-maints.rsi # Mari
+  #/\/\ Maristation - Unneeded.
 
 - type: entity
   parent: AirlockMaintRnDLocked
@@ -1145,8 +1187,10 @@
   - type: ContainerFill
     containers:
       board: [ DoorElectronicsMedicalResearch ]
-  - type: Sprite
-    sprite: _Maristation/Structures/Doors/Airlocks/Standard/airlock-maints.rsi # Mari
+  #\/\/ Maristation - Unneeded.
+  #- type: Sprite
+  #  sprite: _Maristation/Structures/Doors/Airlocks/Standard/airlock-maints.rsi # Mari
+  #/\/\ Maristation - Unneeded.
 
 - type: entity
   parent: AirlockMaintSec # Funkystation
@@ -1156,8 +1200,10 @@
   - type: ContainerFill
     containers:
       board: [ DoorElectronicsSecurity ]
-  - type: Sprite
-    sprite: _Maristation/Structures/Doors/Airlocks/Standard/airlock-maints.rsi # Mari
+  #\/\/ Maristation - Unneeded.
+  #- type: Sprite
+  #  sprite: _Maristation/Structures/Doors/Airlocks/Standard/airlock-maints.rsi # Mari
+  #/\/\ Maristation - Unneeded.
 
 - type: entity
   parent: AirlockMaintSecLocked
@@ -1167,8 +1213,10 @@
   - type: ContainerFill
     containers:
       board: [ DoorElectronicsDetective ]
-  - type: Sprite
-    sprite: _Maristation/Structures/Doors/Airlocks/Standard/airlock-maints.rsi # Mari
+  #\/\/ Maristation - Unneeded.
+  #- type: Sprite
+  #  sprite: _Maristation/Structures/Doors/Airlocks/Standard/airlock-maints.rsi # Mari
+  #/\/\ Maristation - Unneeded.
 
 - type: entity
   parent: AirlockMaintCommandLocked
@@ -1178,8 +1226,10 @@
   - type: ContainerFill
     containers:
       board: [ DoorElectronicsHeadOfPersonnel ]
-  - type: Sprite
-    sprite: _Maristation/Structures/Doors/Airlocks/Standard/airlock-maints.rsi # Mari
+  #\/\/ Maristation - Unneeded.
+  #- type: Sprite
+  #  sprite: _Maristation/Structures/Doors/Airlocks/Standard/airlock-maints.rsi # Mari
+  #/\/\ Maristation - Unneeded.
 
 - type: entity
   parent: AirlockMaintCommandLocked
@@ -1189,8 +1239,10 @@
   - type: ContainerFill
     containers:
       board: [ DoorElectronicsCaptain ]
-  - type: Sprite
-    sprite: _Maristation/Structures/Doors/Airlocks/Standard/airlock-maints.rsi # Mari
+  #\/\/ Maristation - Unneeded.
+  #- type: Sprite
+  #  sprite: _Maristation/Structures/Doors/Airlocks/Standard/airlock-maints.rsi # Mari
+  #/\/\ Maristation - Unneeded.
 
 - type: entity
   parent: AirlockMaintCommandLocked
@@ -1200,8 +1252,10 @@
   - type: ContainerFill
     containers:
       board: [ DoorElectronicsChiefEngineer ]
-  - type: Sprite
-    sprite: _Maristation/Structures/Doors/Airlocks/Standard/airlock-maints.rsi # Mari
+  #\/\/ Maristation - Unneeded.
+  #- type: Sprite
+  #  sprite: _Maristation/Structures/Doors/Airlocks/Standard/airlock-maints.rsi # Mari
+  #/\/\ Maristation - Unneeded.
 
 - type: entity
   parent: AirlockMaintCommandLocked
@@ -1211,8 +1265,10 @@
   - type: ContainerFill
     containers:
       board: [ DoorElectronicsChiefMedicalOfficer ]
-  - type: Sprite
-    sprite: _Maristation/Structures/Doors/Airlocks/Standard/airlock-maints.rsi # Mari
+  #\/\/ Maristation - Unneeded.
+  #- type: Sprite
+  #  sprite: _Maristation/Structures/Doors/Airlocks/Standard/airlock-maints.rsi # Mari
+  #/\/\ Maristation - Unneeded.
 
 - type: entity
   parent: AirlockMaintCommandLocked
@@ -1222,8 +1278,10 @@
   - type: ContainerFill
     containers:
       board: [ DoorElectronicsHeadOfSecurity ]
-  - type: Sprite
-    sprite: _Maristation/Structures/Doors/Airlocks/Standard/airlock-maints.rsi # Mari
+  #\/\/ Maristation - Unneeded.
+  #- type: Sprite
+  #  sprite: _Maristation/Structures/Doors/Airlocks/Standard/airlock-maints.rsi # Mari
+  #/\/\ Maristation - Unneeded.
 
 - type: entity
   parent: AirlockMaintCommandLocked
@@ -1233,8 +1291,10 @@
   - type: ContainerFill
     containers:
       board: [ DoorElectronicsResearchDirector ]
-  - type: Sprite
-    sprite: _Maristation/Structures/Doors/Airlocks/Standard/airlock-maints.rsi # Mari
+  #\/\/ Maristation - Unneeded.
+  #- type: Sprite
+  #  sprite: _Maristation/Structures/Doors/Airlocks/Standard/airlock-maints.rsi # Mari
+  #/\/\ Maristation - Unneeded.
 
 - type: entity
   parent: AirlockMaintCommandLocked
@@ -1244,8 +1304,10 @@
   - type: ContainerFill
     containers:
       board: [ DoorElectronicsQuartermaster ]
-  - type: Sprite
-    sprite: _Maristation/Structures/Doors/Airlocks/Standard/airlock-maints.rsi # Mari
+  #\/\/ Maristation - Unneeded.
+  #- type: Sprite
+  #  sprite: _Maristation/Structures/Doors/Airlocks/Standard/airlock-maints.rsi # Mari
+  #/\/\ Maristation - Unneeded.
 
 - type: entity
   parent: AirlockMaintArmory # Funkystation
@@ -1255,8 +1317,10 @@
   - type: ContainerFill
     containers:
       board: [ DoorElectronicsArmory ]
-  - type: Sprite
-    sprite: _Maristation/Structures/Doors/Airlocks/Standard/airlock-maints.rsi # Mari
+  #\/\/ Maristation - Unneeded.
+  #- type: Sprite
+  #  sprite: _Maristation/Structures/Doors/Airlocks/Standard/airlock-maints.rsi # Mari
+  #/\/\ Maristation - Unneeded.
 
 - type: entity
   parent: AirlockSyndicate
