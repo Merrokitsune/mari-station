@@ -1,0 +1,4 @@
+- type: gameMapPool
+  id: MaDefaultMapPool
+  maps:
+  - Saltern-2
