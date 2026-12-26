@@ -1,0 +1,3 @@
+# 2026-12-26 - Atmospheric alt locked button migration.
+LockableButtonAtmosphericsAlt1: LockableButtonEngineeringAlt1
+LockableButtonAtmosphericsAlt2: LockableButtonEngineeringAlt2
