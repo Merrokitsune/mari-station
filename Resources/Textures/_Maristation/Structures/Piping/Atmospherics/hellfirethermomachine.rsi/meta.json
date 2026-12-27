@@ -4,9 +4,13 @@
         "x": 32,
         "y": 32
     },
-    "copyright": "Base sprites taken from tgstation, split to display on two layers (machinebody/panel) by Menshin, and recolored and edited by EmoGarbage404 (github) and chromiumboy (github)",
+    "copyright": "Sprite made by Merrokitsune heavily inspired by sprites taken from tgstation at commit https://github.com/tgstation/tgstation/commit/662c08272acd7be79531550919f56f846726eabb.",
     "license": "CC-BY-SA-3.0",
     "states": [
+        {
+            "name": "freezer",
+            "directions": 1
+        },
         {
             "name": "freezerOff",
             "directions": 1
@@ -32,6 +36,10 @@
                     0.1
                 ]
             ]
+        },
+        {
+            "name": "heater",
+            "directions": 1
         },
         {
             "name": "heaterOff",

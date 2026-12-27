@@ -454,7 +454,7 @@
     sequences: [ [ ], [ HideSpawnMenu ], [ HideSpawnMenu ] ]
   components:
   - type: Sprite
-    sprite: Structures/Piping/Atmospherics/hellfirethermomachine.rsi
+    sprite: _Maristation/Structures/Piping/Atmospherics/hellfirethermomachine.rsi # Mari
   - type: GasThermoMachine
     minTemperature: 13.15 # Funky atmos - /tg/ gases
     heatCapacity: 40000
@@ -473,7 +473,7 @@
     sequences: [ [ ], [ HideSpawnMenu ], [ HideSpawnMenu ] ]
   components:
   - type: Sprite
-    sprite: Structures/Piping/Atmospherics/hellfirethermomachine.rsi
+    sprite: _Maristation/Structures/Piping/Atmospherics/hellfirethermomachine.rsi # Mari
   - type: GasThermoMachine
     maxTemperature: 1593.15 # Funky atmos - /tg/ gases
     heatCapacity: 40000
