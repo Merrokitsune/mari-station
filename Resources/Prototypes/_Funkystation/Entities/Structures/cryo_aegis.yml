@@ -7,5 +7,9 @@
   components:
   - type: ReservedFor
     department: Security
+  # \/\/ Maristation Start.
+  - type: Sprite
+    sprite: _Maristation/Structures/cryostorage-security.rsi # Mari
+  # /\/\ Maristation End.
   - type: PointLight
     color: Red
