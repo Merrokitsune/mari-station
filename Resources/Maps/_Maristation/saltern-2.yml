@@ -6542,8 +6542,6 @@ entities:
       deviceLists:
       - 9041
       - 8476
-      configurators:
-      - invalid
   - uid: 11873
     components:
     - type: Transform
@@ -80437,8 +80435,6 @@ entities:
       deviceLists:
       - 9041
       - 8476
-      configurators:
-      - invalid
   - uid: 11871
     components:
     - type: Transform
@@ -81674,8 +81670,6 @@ entities:
       deviceLists:
       - 9041
       - 8476
-      configurators:
-      - invalid
   - uid: 12057
     components:
     - type: Transform
