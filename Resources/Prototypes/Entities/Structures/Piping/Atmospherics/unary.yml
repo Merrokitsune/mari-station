@@ -318,8 +318,13 @@
     - type: Sprite
       granularLayersRendering: true
       layers:
+        - state: freezer # Maristation - new unshaded state.
+          #map: [ "enum.PowerDeviceVisualLayers.Powered" ] # Maristation - new unshaded state.
+        # \/\/ Maristation Start.
         - state: freezerOff
+          shader: unshaded
           map: [ "enum.PowerDeviceVisualLayers.Powered" ]
+        # /\/\ Maristation End.
         - state: freezerPanelOpen
           map: [ "enum.WiresVisualLayers.MaintenancePanel" ]
         - sprite: !type:CreateVariants
@@ -383,8 +388,13 @@
     - type: Sprite
       granularLayersRendering : true
       layers:
+        - state: heater # Maristation - new unshaded state.
+          #map: [ "enum.PowerDeviceVisualLayers.Powered" ] # Maristation - new unshaded state.
+        # \/\/ Maristation Start.
         - state: heaterOff
+          shader: unshaded
           map: [ "enum.PowerDeviceVisualLayers.Powered" ]
+        # /\/\ Maristation End.
         - state: heaterPanelOpen
           map: ["enum.WiresVisualLayers.MaintenancePanel"]
         - sprite: !type:CreateVariants
