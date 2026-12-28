@@ -318,8 +318,13 @@
     - type: Sprite
       granularLayersRendering: true
       layers:
+        - state: freezer # Maristation - new unshaded state.
+          #map: [ "enum.PowerDeviceVisualLayers.Powered" ] # Maristation - new unshaded state.
+        # \/\/ Maristation Start.
         - state: freezerOff
+          shader: unshaded
           map: [ "enum.PowerDeviceVisualLayers.Powered" ]
+        # /\/\ Maristation End.
         - state: freezerPanelOpen
           map: [ "enum.WiresVisualLayers.MaintenancePanel" ]
         - sprite: !type:CreateVariants
@@ -383,8 +388,13 @@
     - type: Sprite
       granularLayersRendering : true
       layers:
+        - state: heater # Maristation - new unshaded state.
+          #map: [ "enum.PowerDeviceVisualLayers.Powered" ] # Maristation - new unshaded state.
+        # \/\/ Maristation Start.
         - state: heaterOff
+          shader: unshaded
           map: [ "enum.PowerDeviceVisualLayers.Powered" ]
+        # /\/\ Maristation End.
         - state: heaterPanelOpen
           map: ["enum.WiresVisualLayers.MaintenancePanel"]
         - sprite: !type:CreateVariants
@@ -444,7 +454,7 @@
     sequences: [ [ ], [ HideSpawnMenu ], [ HideSpawnMenu ] ]
   components:
   - type: Sprite
-    sprite: Structures/Piping/Atmospherics/hellfirethermomachine.rsi
+    sprite: _Maristation/Structures/Piping/Atmospherics/hellfirethermomachine.rsi # Mari
   - type: GasThermoMachine
     minTemperature: 13.15 # Funky atmos - /tg/ gases
     heatCapacity: 40000
@@ -463,7 +473,7 @@
     sequences: [ [ ], [ HideSpawnMenu ], [ HideSpawnMenu ] ]
   components:
   - type: Sprite
-    sprite: Structures/Piping/Atmospherics/hellfirethermomachine.rsi
+    sprite: _Maristation/Structures/Piping/Atmospherics/hellfirethermomachine.rsi # Mari
   - type: GasThermoMachine
     maxTemperature: 1593.15 # Funky atmos - /tg/ gases
     heatCapacity: 40000

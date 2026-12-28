@@ -7,6 +7,10 @@
   components:
   - type: ReservedFor
     department: Command
+  # \/\/ Maristation Start.
+  - type: Sprite
+    sprite: _Maristation/Structures/cryostorage-command.rsi # Mari
+  # /\/\ Maristation End.
   - type: ComfyCryoPod
   - type: PointLight
     color: Gold

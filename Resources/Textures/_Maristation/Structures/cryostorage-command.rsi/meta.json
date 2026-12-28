@@ -1,0 +1,19 @@
+{
+  "version": 1,
+  "license": "CC-BY-SA-3.0",
+  "copyright": "Taken from shiptest at commit https://github.com/shiptest-ss13/Shiptest/commit/bb653638e87a2ca96f156d8bb3fd62ab164dca7a and edited by Merrokitsune with palette taken from tgstation at commit https://github.com/tgstation/tgstation/commit/0671297bb1c1b31d5885f2768aecbe9dc51d39e7.",
+  "size": {
+    "x": 32,
+    "y": 32
+  },
+  "states": [
+    {
+      "name": "sleeper_0",
+      "directions": 4
+    },
+    {
+      "name": "sleeper_1",
+      "directions": 4
+    }
+  ]
+}

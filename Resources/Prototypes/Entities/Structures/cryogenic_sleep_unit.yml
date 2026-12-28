@@ -9,8 +9,8 @@
     - Anchorable
   - type: Rotatable
   - type: Sprite
-    noRot: true
-    sprite: Structures/cryostorage.rsi
+    #noRot: true # Maristation - noRot being enable will make it look off.
+    sprite: _Maristation/Structures/cryostorage.rsi # Mari
     layers:
     - state: sleeper_0
       map: ["base"]

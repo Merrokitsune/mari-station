@@ -1,0 +1,58 @@
+- type: entity
+  parent: CryogenicSleepUnit
+  id: CryogenicSleepUnitIndustrial
+  name: industrial cryogenic sleep unit
+  description: A large super-cooled container that keeps a lot of crewmates safe during space travel.
+  components:
+  - type: Anchorable
+    flags:
+    - Anchorable
+  - type: Rotatable
+  - type: Sprite
+    #noRot: true # Maristation - noRot being enable will make it look off.
+    sprite: _Maristation/Structures/industrialcryostorage.rsi # Mari
+    layers:
+    - state: base
+    - state: open
+      map: ["base"]
+    - state: unshaded
+      shader: unshaded
+  - type: Fixtures
+    fixtures:
+      fix1:
+        shape:
+          !type:PhysShapeAabb
+          bounds: "-1.45,-0.45,1.45,0.45"
+        density: 190
+        mask:
+        - MachineMask
+        layer:
+        - Impassable
+        - MidImpassable
+        - LowImpassable
+        - BulletImpassable
+  - type: GenericVisualizer
+    visuals:
+      enum.CryostorageVisuals.Full:
+        base:
+          True: { state: closed }
+          False: { state: open }
+
+# This one handles all spawns, latejoin and roundstart.
+- type: entity
+  parent: CryogenicSleepUnitIndustrial
+  id: CryogenicSleepUnitIndustrialSpawner
+  suffix: Spawner, Roundstart AllJobs
+  components:
+  - type: ContainerSpawnPoint
+    containerId: storage
+
+# This one only handles latejoin spawns.
+- type: entity
+  parent: CryogenicSleepUnitIndustrial
+  id: CryogenicSleepUnitIndustrialSpawnerLateJoin
+  suffix: Spawner, LateJoin
+  components:
+    - type: ContainerSpawnPoint
+      containerId: storage
+      spawnType: LateJoin
